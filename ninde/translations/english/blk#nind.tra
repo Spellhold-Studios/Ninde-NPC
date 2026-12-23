@@ -33,7 +33,7 @@
 @32   = ~You doubt the truth in my tales? Perhaps it is difficult for one such as you to believe such great acts of valour occur, having never witnessed such yourself.~
 @33   = ~My dear, the only way you could get me to believe your whimsical fabrications would be by feebleminding me in my sleep. I know enough about lying to know when someone else is doing it.~
 @34   = ~Your cynicism is a result of your lifestyle amongst the bottom-feeders of the Waterdhavian underworld. Truly no atmosphere for a Lady of your birth, though as it was not a life of your choosing, I am prepared to give you the benefit of the doubt.~
-@35   = ~Are you always this patronising, or is it just a special occasion? I do not take kindly to condescension, particularly not from puffed up little paladins who lack the brainpower recquired to operate a doorknob. Oh, wait, I forgot. You're not even a paladin. Silly me.~
+@35   = ~Are you always this patronising, or is it just a special occasion? I do not take kindly to condescension, particularly not from puffed up little paladins who lack the brainpower required to operate a doorknob. Oh, wait, I forgot. You're not even a paladin. Silly me.~
 @36   = ~I beg of you, do not try my patience, woman, for while your honeyed words may prove a sound defence against the righteous anger of some, they shall not deter *me*.~
 @37   = ~Oh, believe me, Anomen, my words to you are completely un-honeyed. You're not worth the effort, boy.~
 @38   = ~Hmm... You really are quite miraculous, Anny... your build... so much muscle...~
@@ -134,7 +134,7 @@ at having their faces filleted.~
 @129  = ~So, Haer, you've probably travelled further afield than the rest of us combined, met with and slept with the world and her sister. Am I as beautiful and fascinating as many a coal-eyed Calimshite with only a basic grasp of common has claimed me to be in a darkened dock-side dive? Do I measure up to the plane-fed women of the city of doors? Flame-haired succubi? The dangerous and exotic that haunt the folds of our world? I must know before I die.~
 @130  = ~I will say what you wish me to say, Ninde, which is that in all my travels no eyes but your forget-me-not-blues have imprinted so soft and so bright upon this bard's soul. That no body, even among the richest planar-king's harem is so firm and so ripe, that no-~
 @131  = ~I did not ask for flattery, Haer, I asked for the truth.~
-@132  = ~The truth is, Ninde, my kitten, you are very beautiful. But more then this, you are morally ambiguous, cruel and consumptive as acid, bright and sharp as the note of an Evereskan harp yet as ready and red-cheeked as the sauciest of Illuskan barmaids. But like many great and powerful women, who drive great and powerful men mad, you are greater then the sum of your parts. You are Ninde and my metaphor dies with a single laugh from those rouged lips. More than this, you are my friend, and I am proud to call you so.~
+@132  = ~The truth is, Ninde, my kitten, you are very beautiful. But more than this, you are morally ambiguous, cruel and consumptive as acid, bright and sharp as the note of an Evereskan harp yet as ready and red-cheeked as the sauciest of Illuskan barmaids. But like many great and powerful women, who drive great and powerful men mad, you are greater than the sum of your parts. You are Ninde and my metaphor dies with a single laugh from those rouged lips. More than this, you are my friend, and I am proud to call you so.~
 @133  = ~I fear sometimes that I am a bad person.~
 @134  = ~When they matter, your decisions are the right ones.~
 @135  = ~Well, I think you're about to find out if death was worth fixating over for so long.~
@@ -241,7 +241,7 @@ at having their faces filleted.~
 @236  = ~Honeybunch, I am neither benevolent nor a skilled healer. I help you know because you are, however unwittingly, my ally and protector. Generally speaking, I stay well away from the sufferings of others.~
 @237  = ~That is unfortunate, Ninde. The Order is always on the lookout for healers, however meagre their skill, to assist on campaigns. ~
 @238  = ~Ha! Keldorn, my sweet, that is the equivalent of me suggesting to you 'Oh, did you know that the Shadow Thieves have an opening for a body snatcher? You've seen some dead bodies in your time, fancy trying for it?'~
-@239  = ~Hardly, Ninde. I noticed long ago that your eyes are older then the rest of you, Ninde, and they are tired of seeing suffering. I believe within you there is a force longing to affect change.~
+@239  = ~Hardly, Ninde. I noticed long ago that your eyes are older than the rest of you, Ninde, and they are tired of seeing suffering. I believe within you there is a force longing to affect change.~
 @240  = ~It's a wonder you don't do your back a mischief, old man, the amount of kit you insist on hauling about.~
 @241  = ~Fortunately my body has been made strong by years of exercise and combat. Worry not, Ninde, I'm perfectly capable of carrying this and much else besides.~
 @242  = ~Hmm... I like a battle-hardened body...~
@@ -286,7 +286,7 @@ at having their faces filleted.~
 @281  = ~Take that back, churl.~
 @282  = ~Oh, Mazzy, I jest. But you *are* adorable, you have to admit.~
 @283  = ~Sometimes I have to wonder if I chose the right path in life... (sigh)~
-@284  = ~Mazzy, I am told that one need look no further then the nearest halfling if one seeks a ribald tale or song.~
+@284  = ~Mazzy, I am told that one need look no further than the nearest halfling if one seeks a ribald tale or song.~
 @285  = ~I am afraid you misled, Ninde, at least in my case.~
 @286  = ~How unfortunate. So you never spared any time for the delightful ditties your race is so famous for?~
 @287  = ~I had little time for such distractions and frivolities in my youth, Ninde. A higher calling beckoned.~
@@ -304,7 +304,7 @@ at having their faces filleted.~
 @299  = ~Perhaps Sharess would've been a more suitable deity for you then Shar. That's the kind of thinking that leads to unwanted children, to the spread of diseases, and-~
 @300  = ~And to fond memories? Oh, Mazzy, do you think me a slattern? Heh.~
 @301  = ~Well... no, of course not, Ninde, but-~
-@302  = ~You need not disguise your low opinion of me, halfling... but I'm not a slattern. Infact, like you, I'm rather the humanitarian, trying as best as I can to provide physical and emotional fulfilment to all attractive men I meet!~
+@302  = ~You need not disguise your low opinion of me, halfling... but I'm not a slattern. In fact, like you, I'm rather the humanitarian, trying as best as I can to provide physical and emotional fulfilment to all attractive men I meet!~
 @303  = ~Although fortunately, not everyone distinguishes between the handsome and the ugly when dispensing aid to their fellow beings.~
 @304  = ~Ah, pretty elf, you remind me so much of Boo sometimes!~
 @305  = ~I suppose I should take that as a compliment, since you dote on that filthy creature so. But please, Minsc, do explain. You have such a way with words.~
@@ -338,12 +338,12 @@ at having their faces filleted.~
 @333  = ~I'm sure Elminster hasn't got by all these years by being merely *attractive*.~
 @334  = ~I'm sure you're right. On the other hand, he may be a little on the wrinkly side, but I wouldn't mind him between my sheets for a spell... if you'll excuse the pun.~
 @335  = ~... you're really quite strange, Ninde. I'm - not entirely sure I like you.~
-@336  = ~It's the shadow magic, lovely. It tinkers with the workings a little. Besides, I may be strange, but I'm pretty at the same time, which is more then *some* people here can say.~
+@336  = ~It's the shadow magic, lovely. It tinkers with the workings a little. Besides, I may be strange, but I'm pretty at the same time, which is more than *some* people here can say.~
 @337  = ~Hey, why'd you look at me when you said that? I'm a sex angel compared to you two. Honestly, you looked at me as though I was Great Aunt Mathilda and her marital cabbage! Sheesh.~
 @338  = ~It's nice to meet a fellow noblewoman from time to time on the beaten track, however insipid she happens to be. Although as I understand we both took to this life for very different reasons. I can't say I understand your apparent zeal for this messy business that is adventuring. The odd job here and there in Waterdeep kept bread on the table but all this... walking... and fighting. It's not for a woman of high birth.~
 @339  = ~Perhaps you shouldn't behave in such a superior way, Ninde, and you'd enjoy it a little more. We may be of high birth, but that doesn't really matter on the road, does it?~
 @340  = ~It doesn't change the fact that my feet are more used to silken slippers then these accursed boots, and the most meaningful conversation I seem to be able to extract from my companions comes from a little Spellcaster who should probably still be in diapers. That's you, by the way.~
-@341  = ~Er... thank you, I suppose? Besides, despite your objections our lifestyle, the road makes us all equal, and you should treat everyone else as such, and without the haughteur. You remind me so much of Auntie sometimes!~
+@341  = ~Er... thank you, I suppose? Besides, despite your objections our lifestyle, the road makes us all equal, and you should treat everyone else as such, and without the hauteur. You remind me so much of Auntie sometimes!~
 @342  = ~You can apply your little platitudes 'til the cow's come home, dear, but it doesn't make the blindest bit of difference. Here, alleviate my suffering a little and make me breakfast tomorrow won't you? Be an angel?~
 @343  = ~A second ago you were talking about the lack of class distinction within an adventuring party, and now you're asking *me* to bring you breakfast in bed? I don't think so, Ninde. Consider your victim a little more carefully next time.~
 @344  = ~One day, Ninde, I hope to be as powerful a Spellcaster as you are, much as it pains me to say that.~
@@ -428,12 +428,12 @@ And where do you fall, Ninde? The clever? Why do you believe people shouldn't de
 @422  = ~*We*? I'm involved, now?~
 @423  = ~Of course, my dear, and being the fine examples of womanhood we are, surely it won't be hard to find a volunteer on which to test our principles? (Grin)~
 @424  = ~You were once gifted with an eternity upon Toril, Ninde... how do you bear the weight of your mortality?~
-@425  = ~With suprising ease. At least I'm still... pert. It softens the blow of impending death a little.~
+@425  = ~With surprising ease. At least I'm still... pert. It softens the blow of impending death a little.~
 @426  = ~I should imagine it does. The ravages of old age always struck me as a worse punishment than death itself.~
 @427  = ~Likewise, although I await it with more curiosity then fear.~
 @428  = ~So you remain calm in the face of your impending downfall? Admirable, woman, though fear of death is natural.~
 @429  = ~Impending downfall? Honestly, Viconia, brighten up! You're talking as though I'm on my deathbed already. With any luck I still have a decade or two left. Heh. Are you not pleased? I rather fancied you'd begun to enjoy my company, as unlikely a notion as that is, Drow.~
-@430  = ~Your company is more tolerable then most, I suppose... Though you are on occasion completely infuriating. There has been more then one instance when I have been tempted to box you around the ears.~
+@430  = ~Your company is more tolerable then most, I suppose... Though you are on occasion completely infuriating. There has been more than one instance when I have been tempted to box you around the ears.~
 @431  = ~Oh Viconia, I suppose that is your way of saying that you are quite enraptured by my sparkling wit and excellent conversational skills.~
 @432  = ~You seem especially glum this eve, Daarthir.~
 @433  = ~You're the pot calling the kettle black, so to speak, being the sultana of stoicism yourself.~
