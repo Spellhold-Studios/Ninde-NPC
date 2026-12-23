@@ -6,6 +6,7 @@
 // Ninde Romance & friendship checks
 // ---------------------------------------------
 IF
+    Global("LK#NindeRomanceActive","GLOBAL",0)
     Global("LK#NindeRomanceCheck","GLOBAL",0)
     Gender(Player1,MALE)
     CheckStatGT(Player1,12,CHR)
@@ -16,6 +17,7 @@ THEN
 END
 
 IF
+    Global("LK#NindeFriendshipActive","GLOBAL",0)
     Global("LK#NindeFriendshipCheck","GLOBAL",0)
     Gender(Player1,FEMALE)
 THEN
@@ -41,6 +43,7 @@ THEN
 END
 
 IF
+    OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -73,6 +76,7 @@ THEN
 END
 
 IF
+    OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -98,6 +102,7 @@ END
 
 // Romance dialogue #2: after Spellhold
 IF
+    OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -115,6 +120,7 @@ THEN
 END
 
 IF
+    OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -132,6 +138,7 @@ END
 
 // Romance dialogue #6.2, on waking up
 IF
+    OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -147,7 +154,7 @@ THEN
     Dialogue(Player1)
 END
 
-// Encounterrrr.
+// Chapter six: summon the messenger in Athkatla.
 IF
     InParty(Myself)
     See(Player1)
@@ -155,7 +162,8 @@ IF
     !StateCheck(Player1,CD_STATE_NOTVALID)
     CombatCounter(0)
     !See([ENEMY])
-    OR(7)
+    OR(8)
+      AreaCheck("AR0020")
       AreaCheck("AR0300")
       AreaCheck("AR0400")
       AreaCheck("AR0500")
@@ -183,9 +191,6 @@ THEN
   RESPONSE #100
     IncrementGlobal("LK#Ninde_Encounter","GLOBAL",1)
     RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",50)
-    CreateCreatureOffScreen("LK#NIMES",1)
-    ActionOverride("LK#NIMES",MoveToObject(Player1)
-    ActionOverride("LK#NIMES",StartDialogueNoSet(Player1)
 END
 
 IF 
@@ -195,9 +200,37 @@ THEN
   RESPONSE #100
     IncrementGlobal("LK#Ninde_Encounter","GLOBAL",1)
     RealSetGlobalTimer("LK#NindeFriendTalksTimer","GLOBAL",50)
+END
+
+// Retry in the current district without restarting either relationship timer.
+IF
+    InParty(Myself)
+    See(Player1)
+    !StateCheck(Myself,CD_STATE_NOTVALID)
+    !StateCheck(Player1,CD_STATE_NOTVALID)
+    CombatCounter(0)
+    !See([ENEMY])
+    OR(8)
+      AreaCheck("AR0020")
+      AreaCheck("AR0300")
+      AreaCheck("AR0400")
+      AreaCheck("AR0500")
+      AreaCheck("AR0700")
+      AreaCheck("AR0800")
+      AreaCheck("AR0900")
+      AreaCheck("AR1000")
+    Global("chapter","GLOBAL",%bg2_chapter_6%)
+    Global("LK#Ninde_Encounter","GLOBAL",2)
+    Global("LK#NindeMessengerDelivered","GLOBAL",0)
+    OR(2)
+      Global("LK#NindeRomanceActive","GLOBAL",2)
+      Global("LK#NindeFriendshipActive","GLOBAL",1)
+    !InMyArea("LK#NIMES")
+    !GlobalTimerNotExpired("LK#NindeMessengerRetry","GLOBAL")
+THEN
+  RESPONSE #100
+    SetGlobalTimer("LK#NindeMessengerRetry","GLOBAL",5)
     CreateCreatureOffScreen("LK#NIMES",1)
-    ActionOverride("LK#NIMES",MoveToObject(Player1)
-    ActionOverride("LK#NIMES",StartDialogueNoSet(Player1)
 END
 
 // Lovetalk #16
@@ -246,6 +279,7 @@ THEN
 END
 
 IF
+    Global("LK#NindeFriendshipActive","GLOBAL",1)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -271,6 +305,7 @@ THEN
 END
 
 IF
+    Global("LK#NindeFriendshipActive","GLOBAL",1)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -291,6 +326,7 @@ END
 
 // Friendship dialogue #2: after Spellhold
 IF
+    Global("LK#NindeFriendshipActive","GLOBAL",1)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -308,6 +344,7 @@ THEN
 END
 
 IF
+    Global("LK#NindeFriendshipActive","GLOBAL",1)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -367,6 +404,7 @@ THEN
 END
 
 IF
+    OR(3) Global("LK#NindeFriendshipActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -402,8 +440,9 @@ END
 // ---------------------------------------------
 // Ninde/Haer'Dalis banter, Tree of Life
 IF
+    Global("LK#NindeHaer","GLOBAL",3)
     InParty(Myself)
-    AreaCheck("AR0085")
+    AreaCheck("AR2806")
     InParty("Haerdalis")
     See("Haerdalis")
     !StateCheck("Haerdalis",CD_STATE_NOTVALID)
@@ -412,19 +451,19 @@ IF
     !See([ENEMY])
 THEN
   RESPONSE #100
-    SetGlobal("LK#NindeHaerdalis","GLOBAL",4)
+    SetGlobal("LK#NindeHaer","GLOBAL",4)
 END
 
 IF
     InParty(Myself)
-    AreaCheck("AR0085")
+    AreaCheck("AR2806")
     InParty("Haerdalis")
     See("Haerdalis")
     !StateCheck("Haerdalis",CD_STATE_NOTVALID)
     !StateCheck(Myself,CD_STATE_NOTVALID)
     CombatCounter(0)
     !See([ENEMY])
-    Global("LK#NindeHaerdalis","GLOBAL",4)
+    Global("LK#NindeHaer","GLOBAL",4)
 THEN
   RESPONSE #100
     Interact("Haerdalis")

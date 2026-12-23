@@ -6,11 +6,22 @@ BEGIN ~LK#NIDIL~
 BEGIN ~LK#NIJAM~
 BEGIN ~LK#NIMES~
 
-CHAIN IF ~NumTimesTalkedTo(0)~ THEN LK#NIMES LK#Ninde_Messenger
+CHAIN IF ~Global("LK#Ninde_Encounter","GLOBAL",2)
+    Global("LK#NindeMessengerDelivered","GLOBAL",0)
+    OR(2)
+      Global("LK#NindeRomanceActive","GLOBAL",2)
+      Global("LK#NindeFriendshipActive","GLOBAL",1)
+    InParty("Ninde")
+    InMyArea("Ninde")
+    InMyArea(Player1)
+    !StateCheck("Ninde",CD_STATE_NOTVALID)
+    !StateCheck(Player1,CD_STATE_NOTVALID)
+    CombatCounter(0)
+    !See([ENEMY])~ THEN LK#NIMES LK#Ninde_Messenger
   @0 /* <CHARNAME>, correct?  You and your companions have been summoned by Lord Archonson, concerning a matter of great import. */
   == LK#NINDJ @1 /* Archonson?!  Why the blazes is he here, peon?  And how on Faerun did he know where I was? */
   == LK#NIMES @2 /* My Lord has his sources, Lady Amblecrown.  Follow me. */
-  DO ~StartCutSceneMode() StartCutScene("lk#nict6")~
+  DO ~SetGlobal("LK#NindeMessengerDelivered","GLOBAL",1) StartCutSceneMode() StartCutScene("lk#nict6")~
 EXIT
 
 CHAIN IF ~Global("LK#Ninde_Encounter","GLOBAL",2)~ THEN LK#NIARC LK#NindeEncounter
@@ -88,22 +99,32 @@ EXTERN LK#NINDJ LK#NE_main1
 CHAIN LK#NIARC LK#NE_goodrep
   @47 /* Your reputation as an honourable <PRO_MANWOMAN> is well deserved, <CHARNAME>, as is your reward.  10,000 gold pieces, as per the order of Oliroe Amblecrown, and 5,000 for the capture of a dangerous Sharite.  The church of Selune thanks you...and so do I.  Hunting Ninde was laborious to say the least, but perhaps...perhaps seeing a rope around that neck will deliver a little gratification.  I do not mean to seem bloodthirsty, but to finally see the witch in a fix she can't squirm her way out of has its appeal.  Prufrock, Windhover, bind her. */
   == JAHEIRAJ IF ~InParty("Jaheira") !StateCheck("Jaheira",CD_STATE_NOTVALID)~ THEN @48 /* Is this how quickly you would abandon a woman who, whatever her history, has been a steadfast companion to you?  I had always thought it was her that was fraught with disloyalty. */
-  DO ~SetGlobal("LK#NindeEncounter_givingover","ARLKN1",1) ActionOverride("LK#NIARC",GiveGoldForce(15000)) ActionOverride("Ninde",LeaveParty()) ActionOverride("Ninde",SetGlobal("LK#NindeJoined","LOCALS",0)) StartCutSceneMode() StartCutScene("lk#nict2")~
-EXIT
+END
+  IF ~~ DO ~SetGlobal("LK#NindeEncounter_givingover","ARLKN1",1)
+            ActionOverride("LK#NIARC",GiveGoldForce(15000))
+            ActionOverride("Ninde",SetGlobal("LK#NindeJoined","LOCALS",0))
+            ActionOverride("Ninde",LeaveParty())
+            StartCutSceneMode()
+            StartCutScene("lk#nict2")~ EXIT
 
 
 CHAIN LK#NIARC LK#NE_badrep
   @49 /* Your reputation as an untrustworthy <PRO_MANWOMAN> is clearly undeserved, <CHARNAME>.  But to your reward.  10,000 gold pieces, as per the order of Oliroe Amblecrown, and 5,000 for the capture of a dangerous Sharite.  The church of Selune thanks you...and so do I.  Hunting Ninde was laborious to say the least, but perhaps...perhaps seeing a rope around that neck will deliver a little gratification.  I do not mean to seem bloodthirsty, but to finally see the witch in a fix she can't squirm her way out of has its appeal.  Prufrock, Windhover, bind her. */
   == JAHEIRAJ IF ~InParty("Jaheira") !StateCheck("Jaheira",CD_STATE_NOTVALID)~ THEN @48 /* Is this how quickly you would abandon a woman who, whatever her history, has been a steadfast companion to you?  I had always thought it was her that was fraught with disloyalty. */
-  DO ~SetGlobal("LK#NindeEncounter_givingover","ARLKN1",1) ActionOverride("LK#NIARC",GiveGoldForce(15000)) ActionOverride("Ninde",LeaveParty()) ActionOverride("Ninde",SetGlobal("LK#NindeJoined","LOCALS",0)) StartCutSceneMode() StartCutScene("lk#nict2")~
-EXIT
+END
+  IF ~~ DO ~SetGlobal("LK#NindeEncounter_givingover","ARLKN1",1)
+            ActionOverride("LK#NIARC",GiveGoldForce(15000))
+            ActionOverride("Ninde",SetGlobal("LK#NindeJoined","LOCALS",0))
+            ActionOverride("Ninde",LeaveParty())
+            StartCutSceneMode()
+            StartCutScene("lk#nict2")~ EXIT
 
-CHAIN IF ~Global("LK#NindeEncounter_givingover","ARLKN1",2)~ THEN LK#NINDJ LK#NE_betrayed
+CHAIN IF WEIGHT #-2 ~Global("LK#NindeEncounter_givingover","ARLKN1",2)~ THEN LK#NINDP LK#NE_betrayed
   @50 /* <CHARNAME>, look at me, you snivelling wretch!  Or can you not bear the sight of your own spinelessness?  I had not expected this of you- */
   == LK#NIPRU @51 /* Silence, Amblecrown! */
-  == LK#NINDJ @52 /* Know this, Bhaalspawn; every night may be your last.  I will hunt you as I have been hunted.  I will kill you as these fools would kill me.  Before you die you will look into my eyes and know your own cowardice- */
+  == LK#NINDP @52 /* Know this, Bhaalspawn; every night may be your last.  I will hunt you as I have been hunted.  I will kill you as these fools would kill me.  Before you die you will look into my eyes and know your own cowardice- */
   == LK#NIWIN @53 /* Silence yourself, woman, lest you make your situation worse! */
-  == LK#NINDJ @54 /* These fools will take me no further then the City Gates!  Rest assured, Bhaalspawn, you will be seeing me again.  I am not scared.  Only hopeful.  It is you who should be scared.  Enjoy your reward.  Use it to drink, bed strangers, dance and enjoy your last sweet gulp of this world. */
+  == LK#NINDP @54 /* These fools will take me no further then the City Gates!  Rest assured, Bhaalspawn, you will be seeing me again.  I am not scared.  Only hopeful.  It is you who should be scared.  Enjoy your reward.  Use it to drink, bed strangers, dance and enjoy your last sweet gulp of this world. */
   DO ~SetGlobal("LK#NindeEncounter_givingover","ARLKN1",3) StartCutSceneMode() StartCutScene("lk#nict3")~
 EXIT
 

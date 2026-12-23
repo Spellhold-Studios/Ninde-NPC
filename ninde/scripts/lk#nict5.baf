@@ -5,7 +5,7 @@ THEN
     CutSceneId("Ninde")
     SetGlobal("LK#NindeAbducted","GLOBAL",1)
     DialogInterrupt(FALSE)
-    SetGlobal("LK#NindeJoined","GLOBAL",0)
+    SetGlobal("LK#NindeJoined","LOCALS",0)
     CreateVisualEffectObject("SPDIMNDR",Myself)
     Wait(2)
     MoveBetweenAreas("AR0809",[1830.200],10)

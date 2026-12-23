@@ -1,5 +1,10 @@
 // Romance conflict dialogue
 IF
+    OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2)
+    See(Player1)
+    See("Ninde")
+    !StateCheck(Player1,CD_STATE_NOTVALID)
+    !StateCheck("Ninde",CD_STATE_NOTVALID)
     InParty(Myself)
     InParty("Ninde")
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -9,24 +14,35 @@ IF
     Global("LK#NindeHaerConflict","GLOBAL",0)
 THEN
   RESPONSE #100
-    SetGlobal("LK#NindHaerConflict","GLOBAL",1)
+    SetGlobal("LK#NindeHaerConflict","GLOBAL",1)
     RealSetGlobalTimer("LK#NindeHaerConflictTimer","GLOBAL",1200)
 END
 
 IF
+    OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2)
+    See(Player1)
+    See("Ninde")
+    !StateCheck(Player1,CD_STATE_NOTVALID)
+    !StateCheck("Ninde",CD_STATE_NOTVALID)
     InParty(Myself)
     InParty("Ninde")
     !StateCheck(Myself,CD_STATE_NOTVALID)
     CombatCounter(0)
     !See([ENEMY])
     Global("LK#NindeHaerConflict","GLOBAL",1)
-    RealGlobalTimerExpired("LK#NindeHaerConflict","GLOBAL")
+    RealGlobalTimerExpired("LK#NindeHaerConflictTimer","GLOBAL")
 THEN
   RESPONSE #100
     IncrementGlobal("LK#NindeHaerConflict","GLOBAL",1)
 END
 
 IF
+    OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2)
+    See(Player1)
+    See("Ninde")
+    !StateCheck(Player1,CD_STATE_NOTVALID)
+    !StateCheck("Ninde",CD_STATE_NOTVALID)
+    InParty("Ninde")
     InParty(Myself)
     !StateCheck(Myself,CD_STATE_NOTVALID)
     CombatCounter(0)

@@ -72,6 +72,7 @@ COMPILE EVALUATE_BUFFER ~ninde/dialogue/lk#ni25p.d~
 // Compiling scripts...
 COMPILE EVALUATE_BUFFER ~ninde/scripts/lk#nins.baf~
 COMPILE ~ninde/scripts/lk#nind.baf~
+COMPILE ~ninde/scripts/lk#nimes.baf~
 COMPILE ~ninde/scripts/lk#nicut.baf~
 COMPILE ~ninde/scripts/lk#nict1.baf~
 COMPILE ~ninde/scripts/lk#nict2.baf~
@@ -390,9 +391,9 @@ BUT_ONLY
 COPY_EXISTING ~stolethf.cre~ ~override/lk#nithf.cre~
 	SAY NAME1 @55 /* Shadow Thief */
 	SAY NAME2 @55
-	WRITE_ASCIIE DIALOG          ~%DEST_RES%~ #8
+	WRITE_ASCII  DIALOG          ~~ #8
 	WRITE_ASCIIE DEATHVAR        ~%DEST_RES%~ #32
-	WRITE_ASCIIE SCRIPT_OVERRIDE ~%DEST_RES%~ #8
+	WRITE_ASCII  SCRIPT_OVERRIDE ~~ #8
 BUT_ONLY
 
 // Wraith Scene
@@ -401,7 +402,7 @@ COPY_EXISTING ~tolmag01.cre~ ~override/lk#sykre.cre~
 	SAY NAME2 @57 /* Sykre D'Alysoss */
 	WRITE_ASCII  DIALOG          ~lk#sykre~ #8
 	WRITE_ASCII  DEATHVAR        ~lk#sykre~ #32
-	WRITE_ASCIIE SCRIPT_OVERRIDE ~%DEST_RES%~ #8
+	WRITE_ASCII  SCRIPT_OVERRIDE ~~ #8
 BUT_ONLY
 
 
