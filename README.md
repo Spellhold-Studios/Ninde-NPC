@@ -1,5 +1,5 @@
 
-![Latest Release](https://img.shields.io/github/v/release/SpellholdStudios/Ninde_NPC?include_prereleases&color=darkred)<a name="top" id="top"> </a>
+![Latest Release](https://img.shields.io/github/v/release/Spellhold-Studios/Ninde-NPC?include_prereleases&color=darkred)<a name="top" id="top"> </a>
 ![Platform](https://img.shields.io/static/v1?label=platform&message=windows%20%7C%20Mac%20%7C%20linux&color=informational)
 ![Language](https://img.shields.io/static/v1?label=language&message=English&color=limegreen)
 
@@ -229,6 +229,15 @@ In addition to the methods above for removing individual components, you can com
 
 
 ## <a name="versions" id="versions"></a>Version History
+
+#### Version 3.1 (unreleased)
+
+- Fixed Haer'Dalis's banters and romance conflict, and corrected the timing of Ninde's Underdark transformation.
+- Fixed several friendship, romance and player-initiated dialogue triggers in Shadows of Amn and Throne of Bhaal.
+- Allowed the Chapter Six messenger to find the party again across eight Athkatla districts, including the City Gates.
+- Fixed the betrayal scene with and without Jaheira, and corrected Aran Linvail's follow-up dialogue after taking Ninde into custody.
+- Removed unused script and dialogue references from the Shadow Thief and an unused script reference from Sykre.
+- Corrected typos and formatting in the English text.
 
 #### Version 3.0 (6 March 2020)
 
