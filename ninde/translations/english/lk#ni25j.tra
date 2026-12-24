@@ -26,7 +26,7 @@
 @25   = ~(Pull her closer.)~
 @26   = ~Hide? I dare say the time for hiding things has long since passed.~
 @27   = ~Ninde... not tonight. I'm sorry.~
-@28   = ~(She pulls up and away suddenly, the motion vaguely feline, and your lips find the upper curve of her breast in place of of her mouth. With an amused murmur, she pushes you aside, parting the fabric of her robes in tantalisingly slow fashion. She observes you through lidded eyes as her clothing finally falls free, as she presses your hands against her silken skin.)~
+@28   = ~(She pulls up and away suddenly, the motion vaguely feline, and your lips find the upper curve of her breast in place of her mouth. With an amused murmur, she pushes you aside, parting the fabric of her robes in tantalisingly slow fashion. She observes you through lidded eyes as her clothing finally falls free, as she presses your hands against her silken skin.)~
 @29   = ~(With an amused murmur, she pushes your hands aside, parting the fabric of her robes herself in tantalisingly slow fashion. She observes you through lidded eyes as her clothing finally falls free, as she presses your hands against her silken skin.)~
 @30   = ~So it has... I fear I am somewhat overdressed for the occasion.~
 @31   = ~(Her voice is a lilting murmur, and she hovers tantalisingly out of reach whilst slowly parting the fabric of her robes. She observes you through lidded eyes as her clothing finally falls free, as she presses your hands against her silken skin.)~
@@ -311,7 +311,7 @@
 @310  = ~Why indeed? It is certainly simpler, in its own way, and yet...~
 @311  = ~Perverse though I may be... I do not know.~
 @312  = ~I do not doubt that for a moment, Bhaalspawn.~
-@313  = ~Have I? Or perhap I simply know you better than you know yourself, Bhaalspawn.~
+@313  = ~Have I? Or perhaps I simply know you better than you know yourself, Bhaalspawn.~
 @314  = ~Sometimes I wonder if I truly knew what it entailed, selling myself to you despite Ellesime's objections. Perhaps... perhaps she was right.~
 @315  = ~Well, it's somewhat too late to change your mind now.~
 @316  = ~You'd really prefer the alternative?~
@@ -444,7 +444,7 @@
 @443  = ~When one lacks a soul, one is inclined to become sentimental about the strangest of things. Really, dear, I would expect you to have a longer memory.~
 @444  = ~Odd? Perhaps. When one lacks a soul, one is inclined to be sentimental about the strangest of things, dear.~
 @445  = ~Do you? I am quite sure that is difficult enough for you without my distractions.~
-@446  = ~It is almost... sad to see just how far this coven had fallen. Bodhi's tastes in accomodations were dreadful enough, but even her garish hieroglyphs were preferable to this... this travesty. One can be dead--or technically so--without *living* like it.~
+@446  = ~It is almost... sad to see just how far this coven had fallen. Bodhi's tastes in accommodations were dreadful enough, but even her garish hieroglyphs were preferable to this... this travesty. One can be dead--or technically so--without *living* like it.~
 @447  = ~I don't know. The honesty is somewhat refreshing.~
 @448  = ~Is that supposed to be clever wordplay? You're off your game, Ninde.~
 @449  = ~Well, they're entirely dead now, and their terrible fashion sense along with them.~
@@ -466,7 +466,7 @@
 @465  = ~Simply... simply this. This meaningless, anonymous final death.~
 @466  = ~Stop being so morbid, Ninde. They're just vampires.~
 @467  = ~If you hope to find meaning in death, perhaps you should convert to Kelemvor's worship instead.~
-@468  = ~Nicer accomodations wouldn't have given their deaths meaning. Only a life well spent does that.~
+@468  = ~Nicer accommodations wouldn't have given their deaths meaning. Only a life well spent does that.~
 @469  = ~Anonymity is for those who skulk about in abandoned prisons, elf. My name certainly won't be disappearing anytime soon.~
 @470  = ~Just vampires... odd. Even now I feel as much kinship towards these wretched fools as I do towards the living. But perhaps that should not surprise me so.~
 @471  = ~Shar, what a thought. No, I think I should rather face the emptiness than pretend to deny it.~
@@ -483,7 +483,7 @@
 @482  = ~Maternal feeling? This is... not the sort of love one would hope to find in a storybook, <PRO_GIRLBOY>. No, this is something else entirely.~
 @483  = ~No... no, insanity is something different... something one can feel stirring in the darker places of one's mind. I do not doubt that the witch was insane as well, but this... this is something else entirely.~
 @484  = ~Very clever, Bhaalspawn. But I am in no mood for your grotesque witticisms to<DAYNIGHT>, <PRO_GIRLBOY>. This... I do not quite know what to make of it.~
-@485  = ~Your sentimental degressions, such as they are, are not particularly diverting to<DAYNIGHT>, Bhaalspawn. This is... not the sort of love one would hope to find in a storybook, <PRO_GIRLBOY>.~
+@485  = ~Your sentimental digressions, such as they are, are not particularly diverting to<DAYNIGHT>, Bhaalspawn. This is... not the sort of love one would hope to find in a storybook, <PRO_GIRLBOY>.~
 @486  = ~I see that this place makes you even more sour and insufferable than you normally are, Bhaalspawn.~
 @487  = ~I wonder if she would have wished it returned, had she guessed that some mad spark of devotion would survive within that shrivelled heart of hers. I think... truly, I do not know what I think. How very odd.~
 @488  = ~Odd indeed. You're not normally at a loss for words.~
@@ -532,10 +532,10 @@
 @531  = ~Draw steel, you mad witch!~
 @532  = ~I am perfectly fine, Bhaalspawn. In fact, I can scarcely recall ever having been better. Most peculiar, what a few litres of spilt phantom's blood can do for one's humour.~
 @533  = ~Maddened, am I? Why, Bhaalspawn, I can scarcely recall having felt better. Most peculiar, what a few litres of spilt phantom's blood can do for one's humour.~
-@534  = ~You're quite welcome, Bhaalpsawn. Why, 'tis most peculiar what a few litres of spilt phantom's blood can do for one's humour.~
+@534  = ~You're quite welcome, Bhaalspawn. Why, 'tis most peculiar what a few litres of spilt phantom's blood can do for one's humour.~
 @535  = ~That reveals a distinct lack of imagination on your part, Bhaalspawn. Ahh, but it is most peculiar what a few litres of spilt phantom's blood can do for one's humour.~
 @536  = ~It is a shame that <PRO_HESHE> left no corpse behind. I would have liked the chance to study it. Such an intriguing prize would have improved this utterly miserable experience considerably.~
-@537  = ~Yeah... my dead doppleganger's body is not really my idea of fine decoration.~
+@537  = ~Yeah... my dead doppelganger's body is not really my idea of fine decoration.~
 @538  = ~Only a necromancer could have so little understanding of how illusions actually work.~
 @539  = ~I'm quite sure that was illusory, Ninde.~
 @540  = ~Don't you ever get tired of these morbid musings?~
@@ -751,8 +751,8 @@
 @750  = ~Ninde does not have friends, she has sycophants. And there is always room for more of those, dear.~
 @751  = ~Black, I suppose. Imagine the stains if I wore, say, yellow, in my line of work.~
 @752  = ~Fly Traps, darling. There's something delightfully predatory about them, don't you think?~
-@753  = ~Ooh... More then you can count on your toes and fingers, Bhaalspawn. Possibly even more than the hairs on your back!~
-@754  = ~Ooh... More then you can count on your toes and fingers, Bhaalspawn.~
+@753  = ~Ooh... More than you can count on your toes and fingers, Bhaalspawn. Possibly even more than the hairs on your back!~
+@754  = ~Ooh... More than you can count on your toes and fingers, Bhaalspawn.~
 @755  = ~Enough to know that love is very frightful and powerful thing, and not to be bandied about.~
 @756  = ~I suppose it would have been my... my home in Waterdeep, although it was burnt to the ground during the Time of Troubles. There used to be this beautiful silver birch in the courtyard. When I was a child I would make holes in the leaves and stare through them up at the sun.~
 @757  = ~And it just smelt so... so clean. With the lemon grass and the pines in the gardens. But Shar, I'm being sentimental again.~
@@ -787,7 +787,7 @@
 @786  = ~(You find that this time, it is Ninde's face that arrests your attention. She isn't conventionally pretty, not at all, yet the daring unsymmetrical has an unspeakable appeal. Perhaps it is the way her rude scarlet mouth always looks slightly, childishly petulant. Perhaps it is the gentle tilt of her eyes, at once lively and appraising. Either way, the sensuality of the sun elf's character is ever at play in her features.)~
 @787  = ~(Although you begin admiring Ninde's figure, you soon notice her gait; and you could swear, she is the proud possessor of the most arrogant walk you have ever seen on a woman. Abandoning the sensual swing she usually adopts when the party is at leisure, while marching, she canters boldly forward. It isn't the usual adventurer's trudge, or the walk of a woman aware of her insignificance. No. Ninde's walk is the walk of a woman on her way to a very good time, and fully aware of how much she deserves it.)~
 @788  = ~(As occasionally happens during the toil of the day, you find a brief moment to steal a glance at Ninde. When she bends down to reach for a waterskin, you find yourself studying the wild, racehorse look her slender body gives her. Built a little more solidly than many of her race, you watch as she rolls up the sleeves of her robe. Her forearms, ridged by not the smallest of scars, look like they would be soft to the touch, if you dared to touch them.)~
-@789  = ~(There is a suspiciously hard look in Ninde's face, today, and you surmise that to approach her could be more then a little hazardous. You can still watch from afar, however, as annoyance sparks behind her eyes, like a chunk of yellow amber catching the sunlight. The button nose crinkles at every hold-up, every small annoyance, and her red mouth twitches more impetuously than ever.)~
+@789  = ~(There is a suspiciously hard look in Ninde's face, today, and you surmise that to approach her could be more than a little hazardous. You can still watch from afar, however, as annoyance sparks behind her eyes, like a chunk of yellow amber catching the sunlight. The button nose crinkles at every hold-up, every small annoyance, and her red mouth twitches more impetuously than ever.)~
 @790  = ~(Walking behind Ninde is more of a pleasure than you dare admit. Whether she is aware of your gaze or not, she trots in front of you with the most practiced sway of the hips, demonstrating precisely how very aware she is of the mesmeric qualities of the curvaceous female form. Your scrutiny is prematurely curtailed, however, as you decide you best shift your attention before Ninde becomes aware of it. You know you'll never hear the end of it, if she does.)~
 @791  = ~(Ninde has lowered her hood, and is re-arranging her hair, drawing its silky black mass back into a neat braid. Her profile is more delicate than her face when viewed from the front, perhaps because of the spidery lashes, the daintily projecting lips.)~
 @792  = ~(To your surprise, you find Ninde reciprocating your gaze. At first she looks suspicious, but then her hard mouth breaks into an easy, devil-may-care smile, drawing her black-gold eyes across your shoulders, your jaw. She gives you an insouciant wink, before turning away.)~
@@ -802,7 +802,7 @@
 @801  = ~(For some reason Ninde stands with her eyes closed, as though in some kind of trance. You take the opportunity to run a hand through her dark hair. As you do so, Ninde murmurs as though gently awoken, and a smile spreads across her lips.)~
 @802  = ~(Ninde is re-arranging her hair, drawing it into a neat plait at the back of her head. With some idea of offering assistance, you reach forward, only to find your fingers slapped away by the tortoiseshell comb she efficaciously brandishes.)~
 @803  = ~Tsk! One doesn't interfere with Ninde's hair, dear.~
-@804  = ~(When Ninde leans forward, her hair falls, a dark curtain, behind her elegant profile. You reach to draw it back behind her shoulder. To your suprise, she seems to momentarily press the side of her face against your hand, a movement at once cat-like and vulnerable. A moment later, and she withdraws.)~
+@804  = ~(When Ninde leans forward, her hair falls, a dark curtain, behind her elegant profile. You reach to draw it back behind her shoulder. To your surprise, she seems to momentarily press the side of her face against your hand, a movement at once cat-like and vulnerable. A moment later, and she withdraws.)~
 @805  = ~(Ninde is still, her features perched above her spell book with a studious frown. Her hair obscures half her face, and she seems not to notice as you begin to run your fingers through it's smoky waves. She is still unmoved from her studies as you begin to inexpertly braid small sections of it, and the pair of you sit undisturbed for quite a while. Ninde, absorbed in the runic wonders of her art, and you in the carbon glory of her tresses.)~
 @806  = ~(As you gently brush your fingertips against a few fly away strands of the sun elf's hair, you find your attentions met with a harsh glare.)~
 @807  = ~I'm an archmage, darling, not a pony. Kindly leave off the stroking.~
@@ -836,7 +836,7 @@
 @835  = ~Not bad at all, <CHARNAME>. Not bad at all.~
 @836  = ~(You smile with camaraderie, but in response she quirks a brow and gazes at you with weary disgust.)~
 @837  = ~Why the idiot grin, <CHARNAME>? It doesn't endear you to me at all.~
-@838  = ~(To your surprise, Ninde leans forward and closer to your face as you grin at her. You think for a brief, uncertain moment that she is about to kiss you. The illusion is predictably shattered as a high, apalled little cry issues from her.)~
+@838  = ~(To your surprise, Ninde leans forward and closer to your face as you grin at her. You think for a brief, uncertain moment that she is about to kiss you. The illusion is predictably shattered as a high, appalled little cry issues from her.)~
 @839  = ~Broccoli! You have broccoli in your teeth. How freakish you look!~
 @840  = ~Why does the young Bhaalspawn look so pleased? Has he finally figured out how to button his tunic without Gorion helping him? Hm?~
 @841  = ~If you smiled any harder, your face would split in half. I've seen it happen actually, very horrible sort of magical accident, that.~
@@ -890,7 +890,7 @@
 @889  = ~(As you ogle her, Ninde begins to giggle.)~
 @890  = ~Oh <CHARNAME>, it's hopeless, you know. I'm never going to like you.~
 @891  = ~(You provocatively raise a brow at Ninde as she walks by you, seemingly engrossed in the state of her nails, which she makes a habit of meticulously cleaning every morning. Her eyes flicker up as she passes by you, however, and noticing your expression, she smiles bashfully, and looking downward, smooths a dark tress behind her long ear.)~
-@892  = ~(Ninde laughs breezily as run your eyes across the smooth skin of her throat and dÃˆcolletage.)~
+@892  = ~(Ninde laughs breezily as run your eyes across the smooth skin of her throat and décolletage.)~
 @893  = ~Mm... If you like that, <CHARNAME>... you ought to see me without this...~
 @894  = ~(The elf provocatively runs a hand along the inner seam of the tight silk bodice that compresses her breasts.)~
 @895  = ~What on Toril is the matter with your eye, Bhaalspawn? You have a nervous twitch? How comical.~
@@ -923,7 +923,7 @@
 @922  = ~That wasn't at all unsatisfactory, Bhaalspawn... you have Lady Amblecrown's seal of approval.~
 @923  = ~(Ninde claps her hands, and smiles.)~
 @924  = ~What a delightful suggestion, dear Bhaalspawn.~
-@925  = ~(To your suprise, Ninde throws herself down and tugs off her leather boots, seeming to relish the inelegance of it all as she wriggles her newly-liberated pink toes. Her feet are comically small - doll like - and precisely manicured, and a feathered serpent with an ugly head is inked coiling around her left ankle. A little thrown by the prospect of giving a foot massage, you hesitate, and only decide you has best go ahead when Ninde clears her throat imperiously. She does, you remind yourself, have very pretty feet, despite the grotesque body art.)~
+@925  = ~(To your surprise, Ninde throws herself down and tugs off her leather boots, seeming to relish the inelegance of it all as she wriggles her newly-liberated pink toes. Her feet are comically small - doll like - and precisely manicured, and a feathered serpent with an ugly head is inked coiling around her left ankle. A little thrown by the prospect of giving a foot massage, you hesitate, and only decide you has best go ahead when Ninde clears her throat imperiously. She does, you remind yourself, have very pretty feet, despite the grotesque body art.)~
 @926  = ~(Kneeling before her, you begin by running your thumbs firmly across the soles of her feet, and she wriggles with pleasure as you do so. It is soon clear that the elf's feet are almost as sensitive as her ears, and her body quivers at every subtle touch. She seems to be enjoying it, however, and as you finish, you cannot help gently tickling the base of her toes. Ninde yelps and giggles, kicking her feet until you release her, before swiftly pulling her boots back on.)~
 @927  = ~Hmm, Bhaalspawn... I'll have to remember not to place myself before you in such a position of... naked vulnerability again. Unless you ask *very* nicely, that is...~
 @928  = ~(Ninde laughs musically, and places a hand on your chest.)~
@@ -931,7 +931,7 @@
 @930  = ~Current circumstances force me to decline, Bhaalspawn. That said... I adore a man skilled with his hands...~
 @931  = ~(Ninde brushes her hand across your chest, her eyes bright. She is, after all, a good part pixie.)~
 @932  = ~... especially when he is liberal in their use.~
-@933  = ~(With a gentlemanly flourish, you take Ninde's hand and lift it to your lips, feeling the cold metal of her jewelery against your mouth. Astoundingly, Ninde does not seem to mind. In fact, she smiles with dignified pleasure.)~
+@933  = ~(With a gentlemanly flourish, you take Ninde's hand and lift it to your lips, feeling the cold metal of her jewellery against your mouth. Astoundingly, Ninde does not seem to mind. In fact, she smiles with dignified pleasure.)~
 @934  = ~'Tis nice to see there are still a few gentlemen left.~
 @935  = ~(You pause opposite Ninde, and hastily catch her fingers up in your hand. Sweeping it to your mouth, you pause, as you notice an expression of intense mortification has made its way on to the elf's face.)~
 @936  = ~What are you doing, Bhaalspawn? Noticed a few crumbs left from breakfast? Frankly, I'd expect more decorum even from you.~

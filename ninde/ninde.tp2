@@ -2,7 +2,7 @@ BACKUP ~ninde/backup~
 //AUTHOR ~Deva, Rhaella and K'aeloree (kae@spellholdstudios.net)~
 SUPPORT ~ Spellhold staff at http://www.shsforums.net/forum/417-ninde/~
 
-VERSION ~v3.0~
+VERSION ~v3.1~
 
 README ~ninde/readme/ninde-readme-english.html~
 
@@ -76,6 +76,9 @@ LANGUAGE ~English~
          ~english~
          ~ninde/translations/english/setup.tra~
 
+LANGUAGE ~Simplified Chinese (translation by DiabloIORI)~
+         ~schinese~
+         ~ninde/translations/schinese/setup.tra~
 
 /* ======================== *
  *  Ninde NPC Mod for BGII  *

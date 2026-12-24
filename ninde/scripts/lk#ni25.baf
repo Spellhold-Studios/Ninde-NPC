@@ -25,6 +25,7 @@ END
 // ---------------------------------------------
 
 IF
+    Global("LK#NindeRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -48,6 +49,7 @@ THEN
 END
 
 IF
+    Global("LK#NindeRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -68,6 +70,7 @@ END
 // morning after, talk 1
 
 IF
+    Global("LK#NindeRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -86,6 +89,7 @@ END
 // Wraith
 
 IF
+    Global("LK#NindeRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -99,6 +103,7 @@ THEN
 END
 
 IF
+    Global("LK#NindeRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -117,6 +122,7 @@ END
 // back to lovetrack
 
 IF
+    Global("LK#NindeRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -130,6 +136,7 @@ THEN
 END
 
 IF
+    Global("LK#NindeRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
@@ -147,6 +154,7 @@ END
 // saradush
 
 IF
+    Global("LK#NindeRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)

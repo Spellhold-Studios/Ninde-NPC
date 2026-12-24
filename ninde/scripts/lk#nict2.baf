@@ -2,7 +2,9 @@ IF
     True()
 THEN
   RESPONSE #100
+    CutSceneId(Player1)
     Wait(1)
+    ActionOverride("Ninde",SetLeavePartyDialogFile())
     SetGlobal("LK#NindeEncounter_givingover","ARLKN1",2)
     ActionOverride("LK#NIPRU",MoveToObject("Ninde"))
     ActionOverride("LK#NIWIN",MoveToObject("Ninde"))

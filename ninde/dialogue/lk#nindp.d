@@ -190,7 +190,7 @@ END
 
 IF ~~ LK#NindeBAbd_STERLING
   SAY @67 /* Yes, let's go. I'd forgotten how much like a charnel house this place smells. */
-  IF ~~ DO ~JoinParty() SetGlobal("LK#NindeJoined","GLOBAL",1) EraseJournalEntry(@26 /* The Final Battle with Bodhi.
+  IF ~~ DO ~SetGlobal("LK#NindeJoined","LOCALS",1) JoinParty() EraseJournalEntry(@26 /* The Final Battle with Bodhi.
 
 Bodhi appeared in an ambush shortly before I reached her haven, warning me that she was aware of my pursuit and attempting to steal from me the one person that is dearest to my heart: Ninde. Of course, Ninde would not be so easily taken; apparently the Ankh she wears protects her from being vampirised. Nonetheless, she has been taken from me. Before Bodhi vanished and unleashed more of her undead creations upon me, she threatened Ninde's life. I cannot give up on the Rhynn Lanthorn...but now the life and immortal soul of the one I love is at stake. I must save her before it becomes too late. */)~ SOLVED_JOURNAL @68 /* The Final Battle with Bodhi.
 
@@ -228,7 +228,7 @@ END
 
 IF ~~ LK#NindeBAbd_LEVWENLEV
   SAY @72 /* I will do so. I don't wish to discuss this now. Or ever again... */
-  IF ~~ DO ~JoinParty() SetGlobal("LK#NindeJoined","GLOBAL",1) SetGlobal("LK#NindeRomanceActive","GLOBAL",3) EraseJournalEntry(@26 /* The Final Battle with Bodhi.
+  IF ~~ DO ~SetGlobal("LK#NindeJoined","LOCALS",1) JoinParty() SetGlobal("LK#NindeRomanceActive","GLOBAL",3) EraseJournalEntry(@26 /* The Final Battle with Bodhi.
 
 Bodhi appeared in an ambush shortly before I reached her haven, warning me that she was aware of my pursuit and attempting to steal from me the one person that is dearest to my heart: Ninde. Of course, Ninde would not be so easily taken; apparently the Ankh she wears protects her from being vampirised. Nonetheless, she has been taken from me. Before Bodhi vanished and unleashed more of her undead creations upon me, she threatened Ninde's life. I cannot give up on the Rhynn Lanthorn...but now the life and immortal soul of the one I love is at stake. I must save her before it becomes too late. */)~ SOLVED_JOURNAL @68 /* The Final Battle with Bodhi.
 
@@ -237,7 +237,7 @@ END
 
 IF ~~ LK#NindeBAbd_AEMISS
   SAY @73 /* I am not here for your pleasure, <CHARNAME>. Now let me leave before I UNWARRANT entirely. */
-  IF ~~ DO ~JoinParty() SetGlobal("LK#NindeJoined","GLOBAL",1) EraseJournalEntry(@26 /* The Final Battle with Bodhi.
+  IF ~~ DO ~SetGlobal("LK#NindeJoined","LOCALS",1) JoinParty() EraseJournalEntry(@26 /* The Final Battle with Bodhi.
 
 Bodhi appeared in an ambush shortly before I reached her haven, warning me that she was aware of my pursuit and attempting to steal from me the one person that is dearest to my heart: Ninde. Of course, Ninde would not be so easily taken; apparently the Ankh she wears protects her from being vampirised. Nonetheless, she has been taken from me. Before Bodhi vanished and unleashed more of her undead creations upon me, she threatened Ninde's life. I cannot give up on the Rhynn Lanthorn...but now the life and immortal soul of the one I love is at stake. I must save her before it becomes too late. */)~ SOLVED_JOURNAL @68 /* The Final Battle with Bodhi.
 
@@ -246,7 +246,7 @@ END
 
 IF ~~ LK#NindeBAbd_UNWARRANT
   SAY @74 /* I really don't know. I don't know who should disgust me and who should please me anymore. Get me out of here, <CHARNAME>, I need to breathe real air again before I can think real thoughts. */
-  IF ~~ DO ~JoinParty() SetGlobal("LK#NindeJoined","GLOBAL",1) EraseJournalEntry(@26 /* The Final Battle with Bodhi.
+  IF ~~ DO ~SetGlobal("LK#NindeJoined","LOCALS",1) JoinParty() EraseJournalEntry(@26 /* The Final Battle with Bodhi.
 
 Bodhi appeared in an ambush shortly before I reached her haven, warning me that she was aware of my pursuit and attempting to steal from me the one person that is dearest to my heart: Ninde. Of course, Ninde would not be so easily taken; apparently the Ankh she wears protects her from being vampirised. Nonetheless, she has been taken from me. Before Bodhi vanished and unleashed more of her undead creations upon me, she threatened Ninde's life. I cannot give up on the Rhynn Lanthorn...but now the life and immortal soul of the one I love is at stake. I must save her before it becomes too late. */)~ SOLVED_JOURNAL @68 /* The Final Battle with Bodhi.
 
@@ -255,7 +255,7 @@ END
 
 IF ~~ LK#NindeBAbd_OWNDEV
   SAY @75 /* If you wish. I do not wish to discuss this now. I must breathe real air again before I can think real thoughts. */
-  IF ~~ DO ~JoinParty() SetGlobal("LK#NindeJoined","GLOBAL",1) EraseJournalEntry(@26 /* The Final Battle with Bodhi.
+  IF ~~ DO ~SetGlobal("LK#NindeJoined","LOCALS",1) JoinParty() EraseJournalEntry(@26 /* The Final Battle with Bodhi.
 
 Bodhi appeared in an ambush shortly before I reached her haven, warning me that she was aware of my pursuit and attempting to steal from me the one person that is dearest to my heart: Ninde. Of course, Ninde would not be so easily taken; apparently the Ankh she wears protects her from being vampirised. Nonetheless, she has been taken from me. Before Bodhi vanished and unleashed more of her undead creations upon me, she threatened Ninde's life. I cannot give up on the Rhynn Lanthorn...but now the life and immortal soul of the one I love is at stake. I must save her before it becomes too late. */)~ SOLVED_JOURNAL @68 /* The Final Battle with Bodhi.
 

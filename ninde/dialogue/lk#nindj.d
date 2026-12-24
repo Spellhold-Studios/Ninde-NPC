@@ -9,7 +9,7 @@ BEGIN LK#NINDJ
 
 // 1. Aran and the Shadow Thieves
 // ------------------------------
-IF ~Global("LK#NindeLoveTalks","GLOBAL",1)~ LK#NL1_intro
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL") Global("LK#NindeLoveTalks","GLOBAL",1)~ LK#NL1_intro
   SAY @0 /* This is certainly a rare treat. I suppose this is what they call 'fresh sea air'? Here I am gadding about with the great unwashed while Aran Linvail is fed seedless grapes by buxom wenches. And I have sand in my undergarments. */
   ++ @1 /* Sand in your undergarments? Offering to assist you is the only chivalrous course of action... */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL1_allowme
   ++ @2 /* Oh Ninde, it is not so bad! The water is clear, the weather fine, and the locals most accommodating...if a little eccentric here and there. */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL1_notsobad
@@ -97,7 +97,7 @@ END
 
 // 2. Soullessness #1
 // ------------------
-IF ~Global("LK#NindeLoveTalks","GLOBAL",3)~ LK#NL2_intro
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalks","GLOBAL",3)~ LK#NL2_intro
   SAY @29 /* I suppose I had best tell you a little more about my...'affliction'. */
   ++ @30 /* Please do. */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL2_main1
   ++ @31 /* Ooh, are you going to tell me all about your rashes in, ah, embarrassing places? (smirk) */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL2_rashes
@@ -171,7 +171,7 @@ END
 
 // 3. Soullessness #2
 // ------------------
-IF ~Global("LK#NindeLoveTalks","GLOBAL",5)~ LK#NL3_intro
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalks","GLOBAL",5)~ LK#NL3_intro
   SAY @60 /* I believe I offered to tell you, <CHARNAME>, of how it was I became...soulless. */
   ++ @61 /* And I'd certainly like to hear. */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL3_liketohear
   ++ @62 /* Let me guess, illicit magical experiment gone horribly wrong? */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL3_letmeguess
@@ -273,7 +273,7 @@ END
 
 // 4. Making your mark
 // -------------------
-IF ~Global("LK#NindeLoveTalks","GLOBAL",7)~ LK#NL4_intro
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalks","GLOBAL",7)~ LK#NL4_intro
   SAY @99 /* I envy you, <CHARNAME>. */
   ++ @100 /* Because of my astonishingly well-honed physique and commanding aura? (smirk) */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL4_physique
   ++ @101 /* And why is that, Ninde? */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL4_main1
@@ -383,20 +383,20 @@ END
 
 // 5. The past, present and future
 // -------------------------------
-IF ~Global("LK#NindeLoveTalks","GLOBAL",9) InParty("Imoen2")~ LK#NL5_intro
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalks","GLOBAL",9) InParty("Imoen2")~ LK#NL5_intro
   SAY @139 /* You have your sister back. I have heard you both hinting at the exceptionally close relationship you shared as children. Ahh, the tomfoolery of youth. I'll warrant back among the echoey turrets and cloistered monks of your adolescence, neither of you supposed you'd one day be spiritually barren 'adventurers' trotting around Amn, subject to the whims of beings superior to yourselves, desperately attempting to maintain a semblance of the reality you once knew. Pity. */
   ++ @140 /* Perhaps things did not transpire quite as I imagined they would, but I always knew adventuring was the right path. I would never have been content being a farmer or a barrel-maker or something. */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL5_alwaysadvent
   ++ @141 /* Danger, adventure, magic, blood! It is the only reality there is! I am leading the life I had always dreamed I would! */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL5_dangerventure
   ++ @142 /* Spiritually barren?! */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL5_spiritbarren
-  ++ @143 /* Frankly, Ninde, you abusive hag, I don't want to talk to you at all. */ DO ~SetGlobal("LK#NindeRomanceActive","GLOBAL",3)~ EXIT
+  ++ @143 /* Frankly, Ninde, you abusive hag, I don't want to talk to you at all. */ DO ~IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1) SetGlobal("LK#NindeRomanceActive","GLOBAL",3)~ EXIT
 END
 
-IF ~Global("LK#NindeLoveTalks","GLOBAL",9) !InParty("Imoen2")~ LK#NL5_introB
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalks","GLOBAL",9) !InParty("Imoen2")~ LK#NL5_introB
   SAY @144 /* You have rescued your sister. I have heard you hinting at the exceptionally close relationship you shared as children, though it may have waned now. Ahh, the tomfoolery of youth. I'll warrant back among the echoey turrets and cloistered monks of your adolescence, neither of you supposed you'd one day be spiritually barren 'adventurers' trotting around Amn, subject to the whims of beings superior to yourselves, desperately attempting to maintain a semblance of the reality you once knew. Pity. */
   ++ @140 /* Perhaps things did not transpire quite as I imagined they would, but I always knew adventuring was the right path. I would never have been content being a farmer or a barrel-maker or something. */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL5_alwaysadvent
   ++ @141 /* Danger, adventure, magic, blood! It is the only reality there is! I am leading the life I had always dreamed I would! */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL5_dangerventure
   ++ @142 /* Spiritually barren?! */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL5_spiritbarren
-  ++ @143 /* Frankly, Ninde, you abusive hag, I don't want to talk to you at all. */ DO ~SetGlobal("LK#NindeRomanceActive","GLOBAL",3)~ EXIT
+  ++ @143 /* Frankly, Ninde, you abusive hag, I don't want to talk to you at all. */ DO ~IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1) SetGlobal("LK#NindeRomanceActive","GLOBAL",3)~ EXIT
 END
 
 IF ~~ LK#NL5_alwaysadvent
@@ -502,7 +502,7 @@ END
 
 // 6.1
 // ---
-IF ~Global("LK#NindeLT6.2WakeUp","GLOBAL",0) Global("LK#NindeLoveTalks","GLOBAL",11)~ LK#NL6_intro
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLT6.2WakeUp","GLOBAL",0) Global("LK#NindeLoveTalks","GLOBAL",11)~ LK#NL6_intro
   SAY @176 /* Guard duty is truly the most dreary of necessities. <CHARNAME>, sit with me a while, won't you, so that we might talk? */
   ++ @177 /* Very well, I am not too tired. */ DO ~SetGlobal("LK#NindeLT6.2WakeUp","GLOBAL",1)~ + LK#NL6_verywell
   ++ @178 /* Ninde, guard duty is not supposed to be enjoyable. It's a duty that everyone in our party must do, irrespective of how tedious they find it. */ DO ~SetGlobal("LK#NindeLT6.2WakeUp","GLOBAL",1)~ + LK#NL6_doduty
@@ -600,11 +600,11 @@ END
 
 // 6.2
 // ---
-IF ~Global("LK#NindeLT6.2WakeUp","GLOBAL",1)~ LK#NL6.2_intro
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLT6.2WakeUp","GLOBAL",1)~ LK#NL6.2_intro
   SAY @214 /* Good morrow, dear. Care for me to finish that story? I'm rather in the mood for a little reminiscing. */
   ++ @215 /* Certainly, I'd never say no to one of your stories. */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1) IncrementGlobal("LK#NindeLT6.2WakeUp","GLOBAL",1)~ + LK#NL6.2_main1
   ++ @216 /* Ah, more creepy antics of Sykre and Ninde. Why not? */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1) IncrementGlobal("LK#NindeLT6.2WakeUp","GLOBAL",1)~ + LK#NL6.2_main1
-  ++ @217 /* There's much to be done, Ninde. I'm not sure there's time right now. */ DO ~SetGlobal("LK#NindeRomanceActive","GLOBAL",3)~ EXIT
+  ++ @217 /* There's much to be done, Ninde. I'm not sure there's time right now. */ DO ~SetGlobal("LK#NindeLT6.2WakeUp","GLOBAL",2) SetGlobal("LK#NindeRomanceActive","GLOBAL",3)~ EXIT
 END
 
 IF ~~ LK#NL6.2_main1
@@ -642,7 +642,7 @@ END
 
 // 7.
 // --
-IF ~Global("LK#NindeLoveTalks","GLOBAL",13)~ LK#NL7_intro
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalks","GLOBAL",13)~ LK#NL7_intro
   SAY @232 /* I've not exactly been rose petals, incense and a kitten to you. Out of curiosity, have you wondered why I haven't slit your throat and made off with all your gold yet? */
   ++ @233 /* Er...no? Should I be? */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL7_suspicion
   ++ @234 /* No, because I know that deep down you *are* a kitten. */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL7_deepdown
@@ -732,7 +732,7 @@ END
 
 // 8.
 // --
-IF ~Global("LK#NindeLoveTalks","GLOBAL",15)~ LK#NL8_intro
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalks","GLOBAL",15)~ LK#NL8_intro
   SAY @261 /* Correct me if I'm wrong, my dear Bhaalspawn, but it seems as though you haven't given much thought as to how you intend to prevent Bodhi, Irenicus and company from using us as so many jars of strawberry preserve. */
   = @262 /* From grinding our bones into luxury bath salts, performing an elaborate puppet show with our skulls, perhaps, if they feel any sort of civic duty, using our dismembered arms to pick up litter from Waukeen's Promenade. Oh, and to complete the festivities, they'll do an abstract finger-painting of our crushing defeat on our dried hides. It will be so terribly amusing for everyone who isn't us. And frankly, I care very little for any who isn't us. Or rather, me. */
   ++ @263 /* And then make stylish lace gloves from our entrails, I suppose. Yes, I'm working on a way round that. */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL8_forget
@@ -884,7 +884,7 @@ END
 
 // 9. Racial (tall races)
 // ----------------------
-IF ~Global("LK#NindeLoveTalks","GLOBAL",17) OR(4) Race(Player1,HUMAN) Race(Player1,HALFORC) Race(Player1,ELF) Race(Player1,HALF_ELF)~ LK#NL9_tall_intro
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL") Global("LK#NindeLoveTalks","GLOBAL",17) OR(4) Race(Player1,HUMAN) Race(Player1,HALFORC) Race(Player1,ELF) Race(Player1,HALF_ELF)~ LK#NL9_tall_intro
   SAY @316 /* (As you walk along, you become slowly immune to the sounds around you, be they the obtrusive flit of birdsong, or the crunch of dust beneath your weary feet. But you do, however, notice the quick colt-like steps, behind you. As they momentarily wake you from the drudgery of marching, you feel two arms rubbing up across your shoulders, along your jaw, and sliding up towards your eyes. They are round and warm. Their fingers work their way across your brow and temples, before abruptly falling to your shoulders once again.) */
   = @317 /* Hello, Bhaalspawn. */
   ++ @318 /* Hello Ninde. Come to torment me? (smile) */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL9_tall_torment
@@ -1184,7 +1184,7 @@ END
 
 // 9. Racial (short races)
 // -----------------------
-IF ~Global("LK#NindeLoveTalks","GLOBAL",17) RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL") OR(3) Race(Player1,HALFLING) Race(Player1,DWARF) Race(Player1,GNOME)~ LK#NL9_short_intro
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalks","GLOBAL",17) RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL") OR(3) Race(Player1,HALFLING) Race(Player1,DWARF) Race(Player1,GNOME)~ LK#NL9_short_intro
   SAY @316 /* (As you walk along, you become slowly immune to the sounds around you, be they the obtrusive flit of birdsong, or the crunch of dust beneath your weary feet. But you do, however, notice the quick colt-like steps, behind you. As they momentarily wake you from the drudgery of marching, you feel two arms rubbing up across your shoulders, along your jaw, and sliding up towards your eyes. They are round and warm. Their fingers work their way across your brow and temples, before abruptly falling to your shoulders once again.) */
   = @317 /* Hello, Bhaalspawn. */
   ++ @318 /* Hello Ninde. Come to torment me? (smile) */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL9_short_torment
@@ -1410,7 +1410,7 @@ END
 
 // 10.
 // ---
-IF ~Global("LK#NindeLoveTalks","GLOBAL",19) RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL")~ LK#NL10_intro
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalks","GLOBAL",19) RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL")~ LK#NL10_intro
   SAY @421 /* Whenever I see blood I can't help but think of Lassal, and as you can imagine, with the amount of it that's flying about these days, I end up thinking of him often...and not always unkindly. */
   ++ @422 /* I got the impression you despised him. */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL10_despised
   ++ @423 /* He tricked you into giving away your soul without making you aware of the consequences of doing so. I wouldn't be able to forgive him that, if I were you. */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL10_givingsoul
@@ -1532,7 +1532,7 @@ END
 
 // 11. What do you like about me?
 // ------------------------------
-IF ~Global("LK#NindeLoveTalks","GLOBAL",21) RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL")~ LK#NL11
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalks","GLOBAL",21) RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL")~ LK#NL11
   SAY @464 /* Often I look around myself at the copious ills of human society, and wonder where it all went wrong for the fledgling race. Then I find myself wondering of everyone I meet...were they borne of love or of something else? */
   = @465 /* It's a marvellous thought, isn't it? Each an every one of us is the result of a good old fashioned bedding. Marriage, rape, an accident, a whore, a hot summer, a drunken fling, a saucy wink, incest, an impassioned affair, a long dreamed of blessing or simply the gods dipping their divine quills into the interminable ink of the realms. Isn't it wonderful? */
   ++ @466 /* No, Ninde, a great many of the things you just mentioned are not wonderful. Far from it, in fact! */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL11_farfromit
@@ -1681,7 +1681,7 @@ END
 
 // 12. After death
 // ---------------
-IF ~Global("LK#NindeLoveTalks","GLOBAL",23) RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL")~ LK#NL12
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalks","GLOBAL",23) RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL")~ LK#NL12
   SAY @518 /* I suppose now is as good a time to ask as any. <CHARNAME>, what do you wish to be done with your body after you die? */
   ++ @519 /* I know I happen to get myself into, er, difficult situations on a-little-bit-more-than-daily basis, but don't start drawing up the plans for the monument yet. */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",3)~ + LK#NL12_monument
   ++ @520 /* If you're trying to be a comforting presence in my time of greatest need, you are failing magnificently. */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",3)~ + LK#NL12_magnificent
@@ -1873,7 +1873,7 @@ END
 
 // 14. History and childhood!
 // --------------------------
-IF ~Global("LK#NindeLoveTalks","GLOBAL",27) RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL")~ LK#NL14
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalks","GLOBAL",27) RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL")~ LK#NL14
   SAY @585 /* You, like I, were adopted. Tell me a little about your foster father, this Gorion... */
   = @586 /* I think I'd like to have met the man who made a <CHARNAME>. */
   ++ @587 /* He was a good, noble man. He died protecting me from my brother, something that will always cause me anguish. */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL14_anguish
@@ -2005,7 +2005,7 @@ END
 
 // 15. The clincher
 // ----------------
-IF ~Global("LK#NindeLoveTalks","GLOBAL",29) RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL")~ LK#NL15
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalks","GLOBAL",29) RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL")~ LK#NL15
   SAY @635 /* You are especially silent tonight, Bhaalspawn. */
   ++ @636 /* Ninde... */  DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1) SetGlobal("LK#NindeRomanceActive","GLOBAL",2)~ + LK#NL15_ninde
   ++ @637 /* And I suppose you've come to get me talking again? I would be...glad of the company. */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1) SetGlobal("LK#NindeRomanceActive","GLOBAL",2)~ + LK#NL15_ninde
@@ -2210,7 +2210,7 @@ END
 
 // 16. Post-encounter
 // ------------------
-IF ~Global("LK#NindeLoveTalks","GLOBAL",31)~ LK#NL16
+IF ~Global("LK#NindeRomanceActive","GLOBAL",2) RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL") Global("LK#NindeLoveTalks","GLOBAL",31)~ LK#NL16
   SAY @698 /* Don't look at me like that, <CHARNAME>. */
   ++ @699 /* You told me that Shadow Thieves murdered your brother. */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL16_shathieves
   ++ @700 /* Like what? Like you're the kind of woman who would murder her father and brother? */ DO ~RealSetGlobalTimer("LK#NindeLoveTalksTimer","GLOBAL",1800) IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL16_murderss
@@ -2508,7 +2508,7 @@ END
 
 // 17.
 // ---
-IF ~Global("LK#NindeLoveTalks","GLOBAL",33)~ LK#NL17
+IF ~Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalks","GLOBAL",33)~ LK#NL17
   SAY @793 /* So it draws to a close. The treehoppers will be saved, Irenicus given a thorough licking--though not literally, he would taste of pickles and old leather--and you will have your soul back. All will be right in the world. */
   ++ @794 /* I don't think so. I have the funny feeling there will be plenty more battles to fight after we have done away with Irenicus. Harder, bloodier ones. */ DO ~IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL17_harbloo
   ++ @795 /* Perhaps all my immediate troubles would come to an end, but I have broader concerns, such as the happiness of my companions, the balance of the very realms. */ DO ~IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL17_balants
@@ -2811,7 +2811,7 @@ END
 
 // Morning After (LT 18)
 // ---------------------
-IF ~Global("LK#NindeLoveTalks","GLOBAL",35)~ LK#NL18
+IF ~Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalks","GLOBAL",35)~ LK#NL18
   SAY @890 /* (You wake with a start, sensing some sudden movement beside you, and reach for your weapon as second nature. As your fingers brush the morning-cooled metal, a softer hand meets your own. Remembering Ninde, you relax, and roll over to face her. She is still, her eyes limpid pools, and she appears to be gazing vacantly at something just beyond your shoulder. After a few moments, she collects herself, and speaks.) */
   = @891 /* Good morning, Bhaalspawn. */
   ++ @892 /* Good morning, Ninde. I trust you slept well? */ DO ~IncrementGlobal("LK#NindeLoveTalks","GLOBAL",1)~ + LK#NL18_GMLOVE
@@ -3625,7 +3625,7 @@ APPEND LK#NINDJ
 
 // 1. Aran and the Shadow Thieves
 // ------------------------------
-IF ~Global("LK#NindeFriendTalks","GLOBAL",1)~ LK#NF1_intro
+IF ~Global("LK#NindeFriendshipActive","GLOBAL",1) RealGlobalTimerExpired("LK#NindeFriendTalksTimer","GLOBAL") Global("LK#NindeFriendTalks","GLOBAL",1)~ LK#NF1_intro
   SAY @0 /* This is certainly a rare treat. I suppose this is what they call 'fresh sea air'? Here I am gadding about with the great unwashed while Aran Linvail is fed seedless grapes by buxom wenches. And I have sand in my undergarments. */
   ++ @1176 /* Sand in your undergarments? A little too much information, perhaps. */ DO ~RealSetGlobalTimer("LK#NindeFriendTalksTimer","GLOBAL",2700) IncrementGlobal("LK#NindeFriendTalks","GLOBAL",1)~ + LK#NF1_allowme
   ++ @2 /* Oh Ninde, it is not so bad! The water is clear, the weather fine, and the locals most accommodating...if a little eccentric here and there. */ DO ~RealSetGlobalTimer("LK#NindeFriendTalksTimer","GLOBAL",2700) IncrementGlobal("LK#NindeFriendTalks","GLOBAL",1)~ + LK#NF1_notsobad
@@ -3713,7 +3713,7 @@ END
 
 // 2. Soullessness #1
 // ------------------
-IF ~Global("LK#NindeFriendTalks","GLOBAL",3)~ LK#NF2_intro
+IF ~Global("LK#NindeFriendshipActive","GLOBAL",1) Global("LK#NindeFriendTalks","GLOBAL",3)~ LK#NF2_intro
   SAY @29 /* I suppose I had best tell you a little more about my...'affliction'. */
   ++ @30 /* Please do. */ DO ~RealSetGlobalTimer("LK#NindeFriendTalksTimer","GLOBAL",2700) IncrementGlobal("LK#NindeFriendTalks","GLOBAL",1)~ + LK#NF2_main1
   ++ @31 /* Ooh, are you going to tell me all about your rashes in, ah, embarrassing places? (smirk) */ DO ~RealSetGlobalTimer("LK#NindeFriendTalksTimer","GLOBAL",2700) IncrementGlobal("LK#NindeFriendTalks","GLOBAL",1)~ + LK#NF2_rashes
@@ -3786,7 +3786,7 @@ END
 
 // 3.
 // --
-IF ~Global("LK#NindeFriendTalks","GLOBAL",5)~ LK#NF3_intro
+IF ~Global("LK#NindeFriendshipActive","GLOBAL",1) Global("LK#NindeFriendTalks","GLOBAL",5)~ LK#NF3_intro
   SAY @1187 /* <CHARNAME>, you operate in a sphere perhaps more traditionally dominated by men, and what you do... you do it well. But tell me, do you find it hard? You can't exactly wander round bragging about the intimidating size of your loins and indulging in manly backslaps as your companions might. */
 	++ @1188 /* It's awful! I feel so left out. Men are such alien creatures to me. */ DO ~RealSetGlobalTimer("LK#NindeFriendTalksTimer","GLOBAL",2700) IncrementGlobal("LK#NindeFriendTalks","GLOBAL",1)~ + LK#NF3_SUCHALZ
 	++ @1189 /* And why not? Anything a man can do, I can do better! */ DO ~RealSetGlobalTimer("LK#NindeFriendTalksTimer","GLOBAL",2700) IncrementGlobal("LK#NindeFriendTalks","GLOBAL",1)~ + LK#NF3_KANDOO
@@ -4316,7 +4316,7 @@ END
 
 // 4.
 // --
-IF ~Global("LK#NindeFriendTalks","GLOBAL",7)~ LK#NF4_intro
+IF ~Global("LK#NindeFriendshipActive","GLOBAL",1) Global("LK#NindeFriendTalks","GLOBAL",7)~ LK#NF4_intro
   SAY @1360 /* Bhaalspawn, let us talk about love, and the trials, tribulations and triumphs thereof. When I was your age I couldn't move for well-muscled suitors. */
   ++ @181 /* Ah, love is all around us. Love lifts us up where we belong. Was it the wise Alaundo who said 'all you need is love?' */ DO ~RealSetGlobalTimer("LK#NindeFriendTalksTimer","GLOBAL",2700) IncrementGlobal("LK#NindeFriendTalks","GLOBAL",1)~ + LK#NF4_lovelove
   ++ @1361 /* Lucky you. Unfortunately, I can't move for well-muscled men who want to chop off my pretty little head. */ DO ~RealSetGlobalTimer("LK#NindeFriendTalksTimer","GLOBAL",2700) IncrementGlobal("LK#NindeFriendTalks","GLOBAL",1)~ + LK#NF4_prettyhead
@@ -4476,7 +4476,7 @@ END
 
 // 5.
 // --
-IF ~Global("LK#NindeFriendTalks","GLOBAL",9)~ LK#NF5_intro
+IF ~Global("LK#NindeFriendshipActive","GLOBAL",1) Global("LK#NindeFriendTalks","GLOBAL",9)~ LK#NF5_intro
   SAY @232 /* I've not exactly been rose petals, incense and a kitten to you. Out of curiosity, have you wondered why I haven't slit your throat and made off with all your gold yet? */
   ++ @233 /* Er...no? Should I be? */ DO ~RealSetGlobalTimer("LK#NindeFriendTalksTimer","GLOBAL",2700) IncrementGlobal("LK#NindeFriendTalks","GLOBAL",1)~ + LK#NF5_suspicion
   ++ @234 /* No, because I know that deep down you *are* a kitten. */ DO ~RealSetGlobalTimer("LK#NindeFriendTalksTimer","GLOBAL",2700) IncrementGlobal("LK#NindeFriendTalks","GLOBAL",1)~ + LK#NF5_deepdown
@@ -4549,7 +4549,7 @@ IF ~~ LK#NF5_traitor
   ++ @1399 /* Great, so I've gone from 'Bhaalspawn' to 'girl'. You'll be asking me to address you by your title next. */ + LK#NF5_beetobee
   ++ @252 /* And...and I like you too. You're a worthy companion and despite your multitude of flaws...a, erm, interesting friend. */ + LK#NF5_ilikeyou2
   ++ @253 /* (smile) If it so rarely bestowed, then your appreciation is an even greater honour, Ninde. */ + LK#NF5_greathonour
-  ++ @257 /* I'm afraid I cannot tolerate your double-crossing any longer, Ninde! You admit you joined this group with the sole intention of murdering me, then expect our conversation to continue? Hah! Draw steel! */ DO ~SetGlobal("LK#NindeRomanceActive","GLOBAL",3) SetGlobal("LK#NindeJoined","LOCALS",0) LeaveParty() Enemy()~ EXIT
+  ++ @257 /* I'm afraid I cannot tolerate your double-crossing any longer, Ninde! You admit you joined this group with the sole intention of murdering me, then expect our conversation to continue? Hah! Draw steel! */ DO ~SetGlobal("LK#NindeFriendshipActive","GLOBAL",3) SetGlobal("LK#NindeJoined","LOCALS",0) LeaveParty() Enemy()~ EXIT
 END
 
 IF ~~ LK#NF5_beetobee
@@ -4574,7 +4574,7 @@ END
 
 // 6.
 // --
-IF ~Global("LK#NindeFriendTalks","GLOBAL",11)~ LK#NF6_intro
+IF ~Global("LK#NindeFriendshipActive","GLOBAL",1) Global("LK#NindeFriendTalks","GLOBAL",11)~ LK#NF6_intro
   SAY @261 /* Correct me if I'm wrong, my dear Bhaalspawn, but it seems as though you haven't given much thought as to how you intend to prevent Bodhi, Irenicus and company from using us as so many jars of strawberry preserve. */
   = @262 /* From grinding our bones into luxury bath salts, performing an elaborate puppet show with our skulls, perhaps, if they feel any sort of civic duty, using our dismembered arms to pick up litter from Waukeen's Promenade. Oh, and to complete the festivities, they'll do an abstract finger-painting of our crushing defeat on our dried hides. It will be so terribly amusing for everyone who isn't us. And frankly, I care very little for any who isn't us. Or rather, me. */
   ++ @263 /* And then make stylish lace gloves from our entrails, I suppose. Yes, I'm working on a way round that. */ DO ~RealSetGlobalTimer("LK#NindeFriendTalksTimer","GLOBAL",2700) IncrementGlobal("LK#NindeFriendTalks","GLOBAL",1)~ + LK#NF6_forget
@@ -4717,7 +4717,7 @@ END
 
 // 7.
 // --
-IF ~Global("LK#NindeFriendTalks","GLOBAL",13)~ LK#NF7_intro
+IF ~Global("LK#NindeFriendshipActive","GLOBAL",1) Global("LK#NindeFriendTalks","GLOBAL",13)~ LK#NF7_intro
   SAY @421 /* Whenever I see blood I can't help but think of Lassal, and as you can imagine, with the amount of it that's flying about these days, I end up thinking of him often...and not always unkindly. */
   ++ @422 /* I got the impression you despised him. */ DO ~RealSetGlobalTimer("LK#NindeFriendTalksTimer","GLOBAL",2700) IncrementGlobal("LK#NindeFriendTalks","GLOBAL",1)~ + LK#NF7_despised
   ++ @423 /* He tricked you into giving away your soul without making you aware of the consequences of doing so. I wouldn't be able to forgive him that, if I were you. */ DO ~RealSetGlobalTimer("LK#NindeFriendTalksTimer","GLOBAL",2700) IncrementGlobal("LK#NindeFriendTalks","GLOBAL",1)~ + LK#NF7_givingsoul
@@ -4838,7 +4838,7 @@ END
 
 // 8. Post-encounter
 // -----------------
-IF ~Global("LK#NindeFriendTalks","GLOBAL",15)~ LK#NF8
+IF ~Global("LK#NindeFriendshipActive","GLOBAL",1) RealGlobalTimerExpired("LK#NindeFriendTalksTimer","GLOBAL") Global("LK#NindeFriendTalks","GLOBAL",15)~ LK#NF8
   SAY @698 /* Don't look at me like that, <CHARNAME>. */
   ++ @699 /* You told me that Shadow Thieves murdered your brother. */ DO ~IncrementGlobal("LK#NindeFriendTalks","GLOBAL",1)~ + LK#NF8_shathieves
   ++ @700 /* Like what? Like you're the kind of woman who would murder her father and brother? */ DO ~IncrementGlobal("LK#NindeFriendTalks","GLOBAL",1)~ + LK#NF8_murderss
@@ -5214,7 +5214,7 @@ IF ~~ LK#UNDK_compro
   ++ @1445 /* Well, elf or not, I still have the utmost respect and admiration for you. Hopefully that cheers you up. */ + LK#UNDK_respeck
   ++ @1446 /* Did I ever tell you how pretty you are, Ninde? You're very pretty. Possibly even the prettiest. */ + LK#UNDK_respeck
   ++ @1447 /* Err... What do you get if you cross a blonde with a Mindflayer? */ + LK#UNDK_mindflayer
-  ++ @1448 /* It's not my job to cheer you up, woman. */ DO ~SetGlobal("LK#NindeRomanctActive","GLOBAL",3)~ + LK#UNDK_woman
+  ++ @1448 /* It's not my job to cheer you up, woman. */ DO ~SetGlobal("LK#NindeFriendshipActive","GLOBAL",3) SetGlobal("LK#NindeRomanceActive","GLOBAL",3)~ + LK#UNDK_woman
 END
 
 IF ~~ LK#UNDK_cpoint
@@ -5223,7 +5223,7 @@ IF ~~ LK#UNDK_cpoint
   ++ @1445 /* Well, elf or not, I still have the utmost respect and admiration for you. Hopefully that cheers you up. */ + LK#UNDK_respeck
   ++ @1446 /* Did I ever tell you how pretty you are, Ninde? You're very pretty. Possibly even the prettiest. */ + LK#UNDK_respeck
   ++ @1447 /* Err... What do you get if you cross a blonde with a Mindflayer? */ + LK#UNDK_mindflayer
-  ++ @1448 /* It's not my job to cheer you up, woman. */ DO ~SetGlobal("LK#NindeRomanctActive","GLOBAL",3)~ + LK#UNDK_woman
+  ++ @1448 /* It's not my job to cheer you up, woman. */ DO ~SetGlobal("LK#NindeFriendshipActive","GLOBAL",3) SetGlobal("LK#NindeRomanceActive","GLOBAL",3)~ + LK#UNDK_woman
  END
 
 IF ~~ LK#UNDK_elfier
@@ -5240,7 +5240,7 @@ IF ~~ LK#UNDK_acquaint
   ++ @1445 /* Well, elf or not, I still have the utmost respect and admiration for you. Hopefully that cheers you up. */ + LK#UNDK_respeck
   ++ @1446 /* Did I ever tell you how pretty you are, Ninde? You're very pretty. Possibly even the prettiest. */ + LK#UNDK_respeck
   ++ @1447 /* Err... What do you get if you cross a blonde with a Mindflayer? */ + LK#UNDK_mindflayer
-  ++ @1448 /* It's not my job to cheer you up, woman. */ DO ~SetGlobal("LK#NindeRomanctActive","GLOBAL",3)~ + LK#UNDK_woman
+  ++ @1448 /* It's not my job to cheer you up, woman. */ DO ~SetGlobal("LK#NindeFriendshipActive","GLOBAL",3) SetGlobal("LK#NindeRomanceActive","GLOBAL",3)~ + LK#UNDK_woman
 END
 
 IF ~~ LK#UNDK_restoration
@@ -5325,18 +5325,20 @@ IF ~~ LK#Ninderebel_speechless
   SAY @1476 /* Oh please, It's not as though I'll cause a mutiny. This company of half-wits couldn't organise a bedding in a brothel. */
   IF ~Global("LK#NindeFriendshipActive","GLOBAL",1)~ DO ~SetGlobal("LK#NindeFriendshipActive","GLOBAL",3)~ EXIT
   IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2)~ DO ~SetGlobal("LK#NindeRomanceActive","GLOBAL",3)~ EXIT
+  IF ~!Global("LK#NindeFriendshipActive","GLOBAL",1) !Global("LK#NindeRomanceActive","GLOBAL",1) !Global("LK#NindeRomanceActive","GLOBAL",2)~ EXIT
 END
 
 IF ~~ LK#Ninderebel_impetuous
   SAY @1477 /* Well aren't you the little drama queen. I'll know to keep myself to myself in the future. */
   IF ~Global("LK#NindeFriendshipActive","GLOBAL",1)~ DO ~SetGlobal("LK#NindeFriendshipActive","GLOBAL",3)~ EXIT
   IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2)~ DO ~SetGlobal("LK#NindeRomanceActive","GLOBAL",3)~ EXIT
+  IF ~!Global("LK#NindeFriendshipActive","GLOBAL",1) !Global("LK#NindeRomanceActive","GLOBAL",1) !Global("LK#NindeRomanceActive","GLOBAL",2)~ EXIT
 END
 
 
 // After Underdark transformation
 // ------------------------------
-IF ~Global("LK#Ninde_transformation","GLOBAL",2) GlobalTimerExpired("LK#Ninde_transformationTimer","GLOBAL")~ LK#NindeUD_begin
+IF ~Global("LK#Ninde_transformation","GLOBAL",2) RealGlobalTimerExpired("LK#Ninde_transformationTimer","GLOBAL")~ LK#NindeUD_begin
   SAY @1478 /* Magnificent. I really do feel quite the changed woman. Almost as changed as that dreadful incident with the chicken during my school days. I never should've been paired with that ghastly Scintilla Fairweather. Her transmutation was so utterly off; I ended up spending three memorable days as a hen. */
   = @1479 /* A rather stylish Ornamental Moonshae Bantam, but a hen nonetheless. This Drow business will take a similar amount of getting used to, but it's preferable to poultrydom. */
   ++ @1480 /* A hen? A bundle of feathery, squawking irritation. That sounds about right. */ DO ~IncrementGlobal("LK#Ninde_transformation","GLOBAL",1)~ + LK#NindeUD_aboutright
@@ -5483,7 +5485,7 @@ END
 // ------------------------------------
 APPEND HAERDAJ
 
-IF ~Global("LK#NindeHaerConflict","GLOBAL",2)~ nh.1
+IF ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) InParty("Ninde") See("Ninde") !StateCheck("Ninde",CD_STATE_NOTVALID) Global("LK#NindeHaerConflict","GLOBAL",2)~ nh.1
   SAY @1531 /* Between ourselves, my raven, what think you of our new she-mage? She has the eyes of a fox, does she not? Yellow. Or of a falcon. But no. No birds for her, I don't think. */
   ++ @1532 /* I think she is a good mage, and a worthy companion. What else is there? */ DO ~IncrementGlobal("LK#NindeHaerConflict","GLOBAL",1)~ + nh.WATXELX
   ++ @898 /* Why? */ DO ~IncrementGlobal("LK#NindeHaerConflict","GLOBAL",1)~ + nh.EYEUWHY
@@ -5611,23 +5613,23 @@ ActionOverride("Aran",SetGlobal("spokeTrip","LOCALS",1))~ + 31
 
 APPEND ARAN
 
-IF ~Global("LK#NindeGivenAran","GLOBAL",1)~ LK#NinAran_end1
+IF WEIGHT #-1 ~Global("spokeTrip","LOCALS",0) Global("LK#NindeGivenAran","GLOBAL",1)~ LK#NinAran_end1
   SAY @1572 /* Yes, well. <CHARNAME>, you have succeeded in the task assigned you. It must have been a bloody affair indeed. */
-  ++ @1573 /* It was. I destroyed many of her followers, but she herself eluded me. */ DO ~AddXPObject(Player1,50000)
+  ++ @1573 /* It was. I destroyed many of her followers, but she herself eluded me. */ DO ~SetGlobal("LK#NindeGivenAran","GLOBAL",2) AddXPObject(Player1,50000)
 AddXPObject(Player2,50000)
 AddXPObject(Player3,50000)
 AddXPObject(Player4,50000)
 AddXPObject(Player5,50000)
 AddXPObject(Player6,50000)
 ActionOverride("Aran",SetGlobal("spokeTrip","LOCALS",1))~ + 28
-  ++ @1574 /* It was, though I am more interested in what she had to say. */ DO ~AddXPObject(Player1,50000)
+  ++ @1574 /* It was, though I am more interested in what she had to say. */ DO ~SetGlobal("LK#NindeGivenAran","GLOBAL",2) AddXPObject(Player1,50000)
 AddXPObject(Player2,50000)
 AddXPObject(Player3,50000)
 AddXPObject(Player4,50000)
 AddXPObject(Player5,50000)
 AddXPObject(Player6,50000)
 ActionOverride("Aran",SetGlobal("spokeTrip","LOCALS",1))~ + 29
-  ++ @1575 /* You still keep secrets! Bodhi said it was you that attacked Irenicus in the first place! */ DO ~AddXPObject(Player1,50000)
+  ++ @1575 /* You still keep secrets! Bodhi said it was you that attacked Irenicus in the first place! */ DO ~SetGlobal("LK#NindeGivenAran","GLOBAL",2) AddXPObject(Player1,50000)
 AddXPObject(Player2,50000)
 AddXPObject(Player3,50000)
 AddXPObject(Player4,50000)
@@ -5721,6 +5723,7 @@ EXIT
 // --------------------
 CHAIN IF WEIGHT #-1 ~InParty("Ninde") See("Ninde") !StateCheck("Ninde",CD_STATE_NOTVALID) RandomNum(2,1) Global("LK#Ninde_belmin","GLOBAL",0)~ THEN BELMIN LK#Ninde_belmin
   @1609 /* You! The sheer self-satisfaction of your manner tells me all. Another of the vile elven ilk dares walk abroad! */
+DO ~SetGlobal("LK#Ninde_belmin","GLOBAL",1)~
   == LK#NINDJ @1610 /* Why, aren't you a quaint little xenophobe! Despite the noise, you add such color to the locality. */
   == BELMIN @1611 /* Am I nothing more than a joke to you, rank sylvan, as you befoul the promenade so? */
   == LK#NINDJ @1612 /* Befouling...hmm. Come, aren't there things you'd rather be doing to me than yelling abuse? I know this marvelous little inn near- */
@@ -5795,36 +5798,39 @@ END
 
 // Brats
 // -----
-CHAIN IF ~See("Ninde")
+CHAIN IF WEIGHT #-1 ~See("Ninde")
 InParty("Ninde")
 !StateCheck("Ninde",CD_STATE_NOTVALID)
 RandomNum(5,1)
 Global("LK#Ninde_brat","AR0700",0)~ THEN BRAT1 LK#Ninde_brat1
 @1633 /* Missus, you're real pretty! Are you a princess? */
+DO ~SetGlobal("LK#Ninde_brat","AR0700",1)~
 == LK#NINDJ @1634 /* No. I'm not a princess. I'm a witch. An evil, evil witch. */
 == BRAT1 @1635 /* A w-witch? */
 == LK#NINDJ @1636 /* That's what I said. And there's a great tradition of witches eating small, irritating children. I thought it a little barbaric, but perhaps there's something to be said for the old ways. Boil a pot and pass me the carving knife! */
 == BRAT1 @1637 /* Mummy! */
 EXIT
 
-CHAIN IF ~See("Ninde")
+CHAIN IF WEIGHT #-1 ~See("Ninde")
 InParty("Ninde")
 !StateCheck("Ninde",CD_STATE_NOTVALID)
 RandomNum(5,1)
 Global("LK#Ninde_brat","AR0700",0)~ THEN BRAT2 LK#Ninde_brat1
 @1633 /* Missus, you're real pretty! Are you a princess? */
+DO ~SetGlobal("LK#Ninde_brat","AR0700",1)~
 == LK#NINDJ @1634 /* No. I'm not a princess. I'm a witch. An evil, evil witch. */
 == BRAT2 @1635 /* A w-witch? */
 == LK#NINDJ @1636 /* That's what I said. And there's a great tradition of witches eating small, irritating children. I thought it a little barbaric, but perhaps there's something to be said for the old ways. Boil a pot and pass me the carving knife! */
 == BRAT2 @1637 /* Mummy! */
 EXIT
 
-CHAIN IF ~See("Ninde")
+CHAIN IF WEIGHT #-1 ~See("Ninde")
 InParty("Ninde")
 !StateCheck("Ninde",CD_STATE_NOTVALID)
 RandomNum(5,1)
-Global("LK#Ninde_brat","AR0700",0)~ THEN BRAT1 LK#Ninde_brat3
+Global("LK#Ninde_brat","AR0700",0)~ THEN BRAT3 LK#Ninde_brat3
 @1633 /* Missus, you're real pretty! Are you a princess? */
+DO ~SetGlobal("LK#Ninde_brat","AR0700",1)~
 == LK#NINDJ @1634 /* No. I'm not a princess. I'm a witch. An evil, evil witch. */
 == BRAT3 @1635 /* A w-witch? */
 == LK#NINDJ @1636 /* That's what I said. And there's a great tradition of witches eating small, irritating children. I thought it a little barbaric, but perhaps there's something to be said for the old ways. Boil a pot and pass me the carving knife! */
@@ -5913,14 +5919,14 @@ IF ~IsGabber(Player1) CombatCounter(0) InParty("Ninde") !StateCheck("Ninde",CD_S
   ++ @1652 /* (Leave Ninde alone) */ EXIT
 END
 
-IF ~IsGabber(Player1) CombatCounter(0) InParty("Ninde") !StateCheck("Ninde",CD_STATE_NOTVALID) OR(2) GlobalLT("LK#NindeLoveTalks","GLOBAL",17) GlobalLT("LK#NindeFriendTalks","GLOBAL",9) OR(2) GlobalGT("LK#NindeLoveTalks","GLOBAL",8) GlobalGT("LK#NindeFriendTalks","GLOBAL",4)~ LK#NindePID2
+IF ~IsGabber(Player1) CombatCounter(0) InParty("Ninde") !StateCheck("Ninde",CD_STATE_NOTVALID) GlobalLT("LK#NindeLoveTalks","GLOBAL",17) GlobalLT("LK#NindeFriendTalks","GLOBAL",9) OR(2) GlobalGT("LK#NindeLoveTalks","GLOBAL",8) GlobalGT("LK#NindeFriendTalks","GLOBAL",4)~ LK#NindePID2
   SAY @1653 /* (Although the mean-spirited lady appears to be tolerating you a little more these days, you can't suppress a nervous smile as her yellow gaze shifts up to your face.) */
   ++ @1650 /* (Ask Ninde a question) */ + LK#NindeChat
   + ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1)  Global("LK#NindeRomanceActive","GLOBAL",2)~ + @1651 /* (Flirt with Ninde) */ + LK#NindeFlirt
   ++ @1652 /* (Leave Ninde alone) */ EXIT
 END
 
-IF ~IsGabber(Player1) CombatCounter(0) InParty("Ninde") !StateCheck("Ninde",CD_STATE_NOTVALID) OR(2) GlobalLT("LK#NindeLoveTalks","GLOBAL",27) GlobalLT("LK#NindeFriendTalks","GLOBAL",13) OR(2) GlobalGT("LK#NindeLoveTalks","GLOBAL",16) GlobalGT("LK#NindeFriendTalks","GLOBAL",8)~ LK#NindePID3
+IF ~IsGabber(Player1) CombatCounter(0) InParty("Ninde") !StateCheck("Ninde",CD_STATE_NOTVALID) GlobalLT("LK#NindeLoveTalks","GLOBAL",27) GlobalLT("LK#NindeFriendTalks","GLOBAL",13) OR(2) GlobalGT("LK#NindeLoveTalks","GLOBAL",16) GlobalGT("LK#NindeFriendTalks","GLOBAL",8)~ LK#NindePID3
   SAY @1654 /* (It is not unusual for Ninde to look bored, and neither is it unusual for her to seek your company when she is so. Seeing her maudlin expression as she picks at her manicured nails, you decide to seize the opportunity.) */
   ++ @1650 /* (Ask Ninde a question) */ + LK#NindeChat
   + ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1)  Global("LK#NindeRomanceActive","GLOBAL",2)~ + @1651 /* (Flirt with Ninde) */ + LK#NindeFlirt
@@ -6964,7 +6970,7 @@ IF ~~ LK#NindeFlirt_massage6
   IF ~~ DO ~SetGlobal("LK#Ninde_massageflirt","GLOBAL",1)~ EXIT
 END
 
-IF WEIGHT #-1 ~Global("LK#Ninde_massageflirt","GLOBAL",2)~ LK#NindeFlirt_massage6.2
+IF WEIGHT #-1 ~OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#Ninde_massageflirt","GLOBAL",2)~ LK#NindeFlirt_massage6.2
   SAY @1906 /* I hope you have not forgotten your promise of a massage, <CHARNAME>? Here...follow me... */
   = @1907 /* (Ninde leads you through the rigmarole of the inn, to her room, the air thick and candlelit, the sounds of dancing and drinking barely audible through the soft chalky walls. Coiling her dark hair up, Ninde asks you to turn your back for a moment, and you do, listening with delight to the unmistakable hiss of skin ridding itself of silk, and then the creak of the mahogany tester bed in the center of the room.) */
   = @1908 /* Come here, <CHARNAME>. */

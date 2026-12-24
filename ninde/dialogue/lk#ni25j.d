@@ -7,7 +7,7 @@ BEGIN LK#NI25J
 // Ninde Lovetalks
 // ---------------------------------------------
 // 1.
-CHAIN IF ~Global("LK#NindeLoveTalksTOB","GLOBAL",1)~ THEN LK#NI25J n1
+CHAIN IF ~Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalksTOB","GLOBAL",1)~ THEN LK#NI25J n1
 @0 /* <CHARNAME>, my lord... my love.  Would you join me for a short time tonight?  I...do not believe that I have properly thanked you for what you did for me. */
 DO ~IncrementGlobal("LK#NindeLoveTalksTOB","GLOBAL",1)
 RealSetGlobalTimer("LK#NindeLoveTalksTOBTimer","GLOBAL",2700)~
@@ -128,7 +128,7 @@ END
 END
 
 // morning after
-CHAIN IF ~Global("LK#NindeMorningTOB","GLOBAL",1)~ THEN LK#NI25J n1.17
+CHAIN IF ~Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeMorningTOB","GLOBAL",1)~ THEN LK#NI25J n1.17
 @39 /* (You awaken to find Ninde still asleep beside you, her dark hair veiling her face, throwing slender shadows across it that seem to dance as she breathes.  She shivers slightly, waking all at once.) */
 DO ~SetGlobal("LK#NindeMorningTOB","GLOBAL",2)~
 END
@@ -206,7 +206,7 @@ END
 END
 
 // 2. Saradush
-CHAIN IF ~Global("LK#NindeLoveTalksTOB","GLOBAL",3)~ THEN LK#NI25J n2
+CHAIN IF ~Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalksTOB","GLOBAL",3)~ THEN LK#NI25J n2
 @64 /* We seem to have finally discovered your native city, Bhaalspawn.  Truth be told, I am really quite underwhelmed by the experience. */
 = @65 /* Tell me, dear, how does it feel to know that while once you may have considered yourself unique amongst men, you were merely another speck of sand in the greater--if rather bleak--desert? */
 = @66 /* Quite literally, in our case.  Really, Bhaalspawn, *must* your grand destiny constantly drag us to such...such inhospitable places? */
@@ -339,7 +339,7 @@ END
 END
 
 // 3. Wraith
-CHAIN IF ~Global("LK#WraithTalk","GLOBAL",2)~ THEN LK#NI25J n3
+CHAIN IF ~Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#WraithTalk","GLOBAL",2)~ THEN LK#NI25J n3
 @108 /* Don't, <CHARNAME>.  Not now. */
 DO ~SetGlobal("LK#WraithTalk","GLOBAL",3)~
 END
@@ -410,7 +410,7 @@ END
 END
 
 // 4. unselfish
-CHAIN IF ~Global("LK#NindeLoveTalksTOB","GLOBAL",5) !Global("LK#NindeSelfish","GLOBAL",1)~ THEN LK#NI25J n4
+CHAIN IF ~Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalksTOB","GLOBAL",5) !Global("LK#NindeSelfish","GLOBAL",1)~ THEN LK#NI25J n4
 @133 /* It is truly an age of miracles we live in, <CHARNAME>, where one might lose a soul and win it back again... a life snatched from Kelemvor's grasp, as it were.  But perhaps it is less...jarring for you.  Your own divine spirit was only lost for a mere matter of weeks, if that. */
 DO ~IncrementGlobal("LK#NindeLoveTalksTOB","GLOBAL",1)~
 END
@@ -534,7 +534,7 @@ END
 END
 
 // 4. selfish
-CHAIN IF ~Global("LK#NindeLoveTalksTOB","GLOBAL",5) Global("LK#NindeSelfish","GLOBAL",1)~ THEN LK#NI25J n4s
+CHAIN IF ~Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalksTOB","GLOBAL",5) Global("LK#NindeSelfish","GLOBAL",1)~ THEN LK#NI25J n4s
 @171 /* Is there something I can do for you, my lord?  Fetch you a drink, perhaps, or conjure a kitchen and procure you a sandwich? */
 DO ~IncrementGlobal("LK#NindeLoveTalksTOB","GLOBAL",1)~
 END
@@ -615,7 +615,7 @@ END
 END
 
 // 5. Saradush sacked
-CHAIN IF ~Global("LK#NindeLoveTalksTOB","GLOBAL",7)~ THEN LK#NI25J n5
+CHAIN IF ~Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalksTOB","GLOBAL",7)~ THEN LK#NI25J n5
 @198 /* Good morning, Bhaalspawn.  I trust you slept well last night? */
 DO ~IncrementGlobal("LK#NindeLoveTalksTOB","GLOBAL",1)
 RealSetGlobalTimer("LK#NindeLoveTalksTOBTimer","GLOBAL",2700)~
@@ -777,7 +777,7 @@ END
 END
 
 // 6. unselfish
-CHAIN IF ~Global("LK#NindeLoveTalksTOB","GLOBAL",9) !Global("LK#NindeSelfish","GLOBAL",1)~ THEN LK#NI25J n6u
+CHAIN IF ~Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalksTOB","GLOBAL",9) !Global("LK#NindeSelfish","GLOBAL",1)~ THEN LK#NI25J n6u
 @248 /* Sometimes I fear that the world has left me behind.  A relic of an age now past... a lost little girl who never had the chance to become her own woman. */
 DO ~IncrementGlobal("LK#NindeLoveTalksTOB","GLOBAL",1)
 RealSetGlobalTimer("LK#NindeLoveTalksTOBTimer","GLOBAL",2700)~
@@ -903,7 +903,7 @@ END
 END
 
 // 6. selfish
-CHAIN IF ~Global("LK#NindeLoveTalksTOB","GLOBAL",9) Global("LK#NindeSelfish","GLOBAL",1)~ THEN LK#NI25J n6s
+CHAIN IF ~Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalksTOB","GLOBAL",9) Global("LK#NindeSelfish","GLOBAL",1)~ THEN LK#NI25J n6s
 @288 /* I'm afraid I find myself feeling altogether rather lacklustre to<DAYNIGHT>, my lord, so forgive me if I do not have it in me to lavish affection upon you this once. */
 DO ~IncrementGlobal("LK#NindeLoveTalksTOB","GLOBAL",1)
 RealSetGlobalTimer("LK#NindeLoveTalksTOBTimer","GLOBAL",2700)~
@@ -1016,7 +1016,7 @@ END
 END
 
 // 7. unselfish
-CHAIN IF ~Global("LK#NindeLoveTalksTOB","GLOBAL",11) !Global("LK#NindeSelfish","GLOBAL",1)~ THEN LK#NI25J n7u
+CHAIN IF ~Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalksTOB","GLOBAL",11) !Global("LK#NindeSelfish","GLOBAL",1)~ THEN LK#NI25J n7u
 @323 /* I am...not who I once was, <CHARNAME>.  The girl I used to be... even the woman who first climbed with you out of Bodhi's crypt all those months ago... they are but distant memories now.  Or the memory of a memory, mayhap, faded and distorted until nothing remains that is not...alien to me now. */
 = @324 /* When I look at myself, 'tis as if I am suddenly peering into a carnival's trick mirror, Bhaalspawn.  That is...very frightening. */
 DO ~IncrementGlobal("LK#NindeLoveTalksTOB","GLOBAL",1)~
@@ -1163,7 +1163,7 @@ END
 END
 
 // 7. selfish
-CHAIN IF ~Global("LK#NindeLoveTalksTOB","GLOBAL",11) Global("LK#NindeSelfish","GLOBAL",1)~ THEN LK#NI25J n7s
+CHAIN IF ~Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeLoveTalksTOB","GLOBAL",11) Global("LK#NindeSelfish","GLOBAL",1)~ THEN LK#NI25J n7s
 @370 /* Bhaalspawn, I... my lord.  I do not believe that I can do this any longer. */
 DO ~IncrementGlobal("LK#NindeLoveTalksTOB","GLOBAL",1)~
 END
@@ -1283,7 +1283,7 @@ END
 END
 
 // 8. final talk, unselfish
-CHAIN IF ~Global("LK#NindeFinalTalkTOB","GLOBAL",2)~ THEN LK#NI25J n8
+CHAIN IF ~Global("LK#NindeRomanceActive","GLOBAL",2) Global("LK#NindeFinalTalkTOB","GLOBAL",2)~ THEN LK#NI25J n8
 @408 /* I fear I may not get the chance to speak with you again, <CHARNAME>, and that... I would regret that most bitterly.  If I have been... cruel with you--and with your heart--then I am sorry. */  
 DO ~IncrementGlobal("LK#NindeFinalTalkTOB","GLOBAL",1)~
 END
@@ -1853,7 +1853,7 @@ IF ~~ p4.16
 	++ @589 /* That's one of the most horrible things I've ever heard, Ninde. */ + p4.17
 	++ @590 /* Forgetting that whole soullessness thing, are we?  I'm afraid your future holds only withering and death. */ + p4.18
 	++ @591 /* There's certainly something dreadful and poetic in that image. */ + p4.19
-	++ @592 /* You're beginning to sound like a child of Bhaal now.  Trust me, I should know. */ + p1.20
+	++ @592 /* You're beginning to sound like a child of Bhaal now.  Trust me, I should know. */ + p4.20
 END
 
 IF ~~ p4.17

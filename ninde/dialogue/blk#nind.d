@@ -351,7 +351,7 @@ at having their faces filleted. */
 EXIT
 
 // Ninde/Haer'Dalis 4
-CHAIN IF ~Global("LK#NindeHaer","GLOBAL",4)~ THEN BHAERDA LK#NindeHaer_4
+CHAIN IF ~AreaCheck("AR2806") InParty("Haerdalis") See("Haerdalis") !StateCheck("Haerdalis",CD_STATE_NOTVALID) Global("LK#NindeHaer","GLOBAL",4)~ THEN BLK#NIND LK#NindeHaer_4
 @129 /* So, Haer, you've probably travelled further afield than the rest of us combined, met with and slept with the world and her sister.  Am I as beautiful and fascinating as many a coal-eyed Calimshite with only a basic grasp of common has claimed me to be in a darkened dock-side dive?  Do I measure up to the plane-fed women of the city of doors?  Flame-haired succubi?  The dangerous and exotic that haunt the folds of our world?  I must know before I die. */
 DO ~SetGlobal("LK#NindeHaer","GLOBAL",5)~
 == BHAERDA @130 /* I will say what you wish me to say, Ninde, which is that in all my travels no eyes but your forget-me-not-blues have imprinted so soft and so bright upon this bard's soul.  That no body, even among the richest planar-king's harem is so firm and so ripe, that no- */

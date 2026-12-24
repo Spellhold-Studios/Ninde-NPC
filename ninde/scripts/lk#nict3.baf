@@ -2,6 +2,7 @@ IF
     True()
 THEN
   RESPONSE #100
+    CutSceneId(Player1)
     ActionOverride("LK#NIPRU",MoveToPoint([1175.25]))
     ActionOverride("LK#NIWIN",MoveToPoint([1175.25]))
     ActionOverride("LK#NIAON",MoveToPoint([1175.25]))

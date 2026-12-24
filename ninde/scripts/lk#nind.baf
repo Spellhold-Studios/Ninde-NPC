@@ -16,6 +16,7 @@ END
 
 // Lovetalk 6, part I
 IF
+    OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2)
     RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL")
     InParty(Myself)
     See(Player1)
@@ -36,6 +37,7 @@ END
 
 // Lovetalk 15, the clincher (evening/night check)
 IF
+    Global("LK#NindeRomanceActive","GLOBAL",1)
     RealGlobalTimerExpired("LK#NindeLoveTalksTimer","GLOBAL")
     InParty(Myself)
     See(Player1)
@@ -72,7 +74,7 @@ IF
       AreaCheck("AR2200")
       AreaCheck("AR2202")
       AreaCheck("AR2203")
-    Global("LK#NindeRomanceActive","GLOBAL",2)
+    Global("LK#NindeRomanceActive","GLOBAL",1)
     Global("LK#NindeLoveTalks","GLOBAL",28)
 THEN
   RESPONSE #100
@@ -108,6 +110,7 @@ END
 
 // Massage flirt
 IF
+    OR(2) Global("LK#NindeRomanceActive","GLOBAL",1) Global("LK#NindeRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Myself,CD_STATE_NOTVALID)
