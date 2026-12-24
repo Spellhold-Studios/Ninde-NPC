@@ -1,7 +1,7 @@
 
 ![Latest Release](https://img.shields.io/github/v/release/Spellhold-Studios/Ninde-NPC?include_prereleases&color=darkred)<a name="top" id="top"> </a>
 ![Platform](https://img.shields.io/static/v1?label=platform&message=windows%20%7C%20Mac%20%7C%20linux&color=informational)
-![Language](https://img.shields.io/static/v1?label=language&message=English&color=limegreen)
+![Language](https://img.shields.io/static/v1?label=language&message=English%20%7C%20Chinese&color=limegreen)
 
 
 <div align="center"><h1>Ninde NPC for BGII</h1>
@@ -194,6 +194,7 @@ In addition to the methods above for removing individual components, you can com
 - Portrait: wonnimchunha.
 - Additional art: vilkacis.
 - Additional help: Tassadar88, Icendoan, SConrad, Zyraen, rbx4, TDouglas, Lycein.
+- Simplified Chinese translation: DiabloIORI.
 - Everyone else from <a href="https://www.gibberlings3.net/forums/">The Gibberlings Three</a>, <a href="http://www.shsforums.net/">Spellhold Studios</a> forums, and the other Infinity Engine gaming and modding communities who offered their help and support.
 
 
@@ -236,8 +237,10 @@ In addition to the methods above for removing individual components, you can com
 - Fixed several friendship, romance and player-initiated dialogue triggers in Shadows of Amn and Throne of Bhaal.
 - Allowed the Chapter Six messenger to find the party again across eight Athkatla districts, including the City Gates.
 - Fixed the betrayal scene with and without Jaheira, and corrected Aran Linvail's follow-up dialogue after taking Ninde into custody.
+- Fixed Mazzy and Korgan saying nothing about Ninde being handed over unless Aerie or Keldorn was also in the party.
 - Removed unused script and dialogue references from the Shadow Thief and an unused script reference from Sykre.
 - Corrected typos and formatting in the English text.
+- Added a Simplified Chinese translation by DiabloIORI.
 
 #### Version 3.0 (6 March 2020)
 
